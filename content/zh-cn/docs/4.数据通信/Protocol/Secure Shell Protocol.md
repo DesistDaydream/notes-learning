@@ -7,8 +7,11 @@ weight: 20
 
 > 参考：
 >
-> - [RFC 4250, The Secure Shell (SSH) Protocol Assigned Numbers](https://datatracker.ietf.org/doc/html/rfc4250)
-> - [RFC 4254, The Secure Shell (SSH) Connection Protocol](https://datatracker.ietf.org/doc/html/rfc4254)
+> - [RFC 4250, The Secure Shell (SSH) Protocol Assigned Numbers](https://datatracker.ietf.org/doc/html/rfc4250) 协议编号分配
+> - [RFC 4251, The Secure Shell (SSH) Protocol Architecture](https://www.rfc-editor.org/info/rfc4251/) 架构
+> - [RFC 4252, The Secure Shell (SSH) Authentication Protocol](https://www.rfc-editor.org/info/rfc4252/) 认证协议
+> - [RFC 4253, The Secure Shell (SSH) Transport Layer Protocol](https://www.rfc-editor.org/info/rfc4253/) 传输层协议
+> - [RFC 4254, The Secure Shell (SSH) Connection Protocol](https://datatracker.ietf.org/doc/html/rfc4254) 连接协议
 > - [Wiki, Secure_Shell_Protocol](https://en.wikipedia.org/wiki/Secure_Shell_Protocol)
 > - <https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-centos-8>
 
