@@ -25,6 +25,10 @@ weight: 20
 
 Grafana 会评估 Expressions 的处理结果（对 Query 查询结果的处理结果），满足条件的将会交给 Notifications 组件。
 
+> [!Attention] Grafana 对 Query 的判断结果只有 0 和 1（i.e. 有 or 没有）。与 Prometheus 的 [Rules](docs/6.可观测性/Metrics/Prometheus/Configuration/Rules.md) 不同，数值的比较逻辑要放在 Condition Expressions 中独立进行。
+>
+> 因为 Grafana 的告警源不是只有 Prometheus，其它数据源的查询语句并不一定可以直接进行数值比较。所以需要这种设计
+
 ## Evaluation behavior
 
 https://grafana.com/docs/grafana/latest/alerting/fundamentals/alert-rule-evaluation/

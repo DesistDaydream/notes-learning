@@ -19141,6 +19141,7 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "PRD.md",
         "Common.md",
         "index_templater.md"
       ]
@@ -19486,6 +19487,12 @@
       "isHidden": false,
       "ctime": 1793341956107,
       "mtime": 1793341968148
+    },
+    "obsidian_template/PRD.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1785157483033,
+      "mtime": 1785157483033
     }
   },
   "showHidden": false,
