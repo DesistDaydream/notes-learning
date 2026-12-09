@@ -17745,7 +17745,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1785157483028,
-      "mtime": 1785157483028
+      "mtime": 1796828422738
     },
     "docs/学习/PKM/写作.md": {
       "isPinned": false,
@@ -17887,14 +17887,14 @@
         "Standard.md",
         "Glossary.md",
         "常用英文.md",
+        "License.md",
         "Foundation",
         "IT",
         "Internet",
         "Agent 与 Proxy.md",
         "B_S 和 C_S 架构.md",
         "南北流量和东西流量.md",
-        "中国行政区划及代码.md",
-        "MIT  开源许可证.md"
+        "中国行政区划及代码.md"
       ]
     },
     "docs/Standard/_index.md": {
@@ -17944,12 +17944,6 @@
       "isHidden": false,
       "ctime": 1788703622835,
       "mtime": 1788703622835
-    },
-    "docs/Standard/MIT  开源许可证.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1778067852571,
-      "mtime": 1778067852571
     },
     "docs/Standard/Foundation": {
       "isPinned": false,
@@ -19492,7 +19486,13 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1785157483033,
-      "mtime": 1785157483033
+      "mtime": 1796829377448
+    },
+    "docs/Standard/License.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1778067852571,
+      "mtime": 1796829439644
     }
   },
   "showHidden": false,

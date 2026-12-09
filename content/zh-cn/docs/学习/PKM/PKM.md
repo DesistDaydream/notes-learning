@@ -65,6 +65,8 @@ e.g. 在 [这篇文章](https://adoyle.me/Today-I-Learned/others/file-naming-wit
 
 # 知识管理工具
 
+## 商业产品
+
 [Notion](https://www.notion.so/)
 
 [语雀](https://www.yuque.com/)
@@ -85,7 +87,9 @@ e.g. 在 [这篇文章](https://adoyle.me/Today-I-Learned/others/file-naming-wit
 
 - 飞书转 Markdown: https://github.com/Wsine/feishu2md
 
----
+[Airtable](https://www.airtable.com/) # 与 飞书 一样
+
+## 开源项目
 
 [Obsidian](/docs/学习/PKM/Obsidian.md) # 闭源的 Markdown 管理程序，有庞大的插件社区生态。
 
@@ -93,13 +97,26 @@ e.g. 在 [这篇文章](https://adoyle.me/Today-I-Learned/others/file-naming-wit
 
 - [公众号-Github 爱好者，专为开发人员构建的个人知识管理工具-Dendron](https://mp.weixin.qq.com/s/HbM93O49aOgW6w_ZX9lzlA)
 
-Tolaria # 开源的 Markdown 管理程序。第一次提交时间： 2026-02-15
-
-- https://github.com/refactoringhq/tolaria
+[Tolaria](https://github.com/refactoringhq/tolaria) # 开源的 Markdown 管理程序。第一次提交时间： 2026-02-15
 
 [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) # 开源版 Notion
 
 - 现阶段(0.0.4)只是一个本地应用程序，无法通过浏览器使用
+
+[pocketbase](https://ganigeorgiev.com/pocketbase/pocketbase) # 简易多维表格，Go 语言编写，SQLite，便捷的 API 访问
+
+- https://github.com/pocketbase/pocketbase 2026-10-26 归档，转移到更自由的 ganigeorgiev 平台
+
+---
+
+https://github.com/baserow/baserow # Python 后端，比较重，功能比较多
+
+避雷的假开源：
+
+- https://github.com/nocodb/nocodb
+- https://github.com/nocobase/nocobase
+- https://github.com/teableio/teable
+- 上面这些都是特别重的项目，并且都有商业引流，与飞书本身无异。并不具备轻量的仅 多维表格、API、等 能力
 
 # 社区
 
