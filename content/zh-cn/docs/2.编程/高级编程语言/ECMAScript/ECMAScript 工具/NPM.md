@@ -1,6 +1,6 @@
 ---
 title: NPM
-weight: 20
+weight: 1
 ---
 
 # 概述
@@ -16,17 +16,24 @@ weight: 20
 
 ## npm 关联文件与配置
 
-npm 从 命令行、环境变量、npmrc 文件 这些地方获取其配置信息：
+> [!Note]
+>
+> `${PREFIX}` 的可用 `npm config get prefix` 命令查看，一般是 Node.js 程序的安装目录。
 
-- **命令行标志**
-- **环境变量**
-- **npmrc 文件** # npm 从以下几个地方依次读取 npmrc 文件
-    - **`${PREFIX}/etc/npmrc`** # 全局配置文件，可以通过 `--globalconfig` 命令行选项或 `${NPM_CONFIG_GLOBALCONFIG}` 环境变量改变其值
-    - **/PATH/TO/NPM/npmrc** # npm 内置的配置文件。这内置的文件是不是不可见的？o(╯□╰)o
-    - **~/.npmrc** # 用户配置文件，可以通过 `--userconfig` 命令行选项或 `${NPM_CONFIG_USERCONFIG}` 环境变量改变其值
-    - **/PATH/TO/MY/PROJECT/.npmrc** # 每个项目自己的配置
+**`${PREFIX}/bin/`** # node, npm, npx 等 CLI 所在目录，该目录通常都会加入到 `${PATH}` 变量中。
 
-**`${PREFIX}/bin/`** # npm 安装的各种依赖包中若包含命令行工具，则会在此目录创建软链接。该目录通常都会加入到 `${PATH}` 变量中。
+- npm 全局安装的各种依赖包中若包含命令行工具，也会在此目录创建软链接。
+
+`${PREFIX}/lib/node_modules/` # npm 安装的全局依赖包存放目录
+
+**npmrc** # [npmrc](docs/2.编程/高级编程语言/ECMAScript/ECMAScript%20工具/npmrc.md) 是 npm 的配置文件。npm 从以下几个地方依次读取 npmrc 文件：
+
+- **/PATH/TO/NPM/npmrc** # 内置配置文件。
+- **`${PREFIX}/etc/npmrc`** # 全局配置文件。可以通过 `--globalconfig` 命令行选项或 `${NPM_CONFIG_GLOBALCONFIG}` 环境变量改变其值
+- **~/.npmrc** # 用户配置文件。可以通过 `--userconfig` 命令行选项或 `${NPM_CONFIG_USERCONFIG}` 环境变量改变其值
+- **/PATH/TO/PROJECT/.npmrc** # 项目配置文件。项目根目录下的 .npmrc 文件，特定于该项目
+
+**~/.npm/** # npm 及其核心生态工具（e.g. npx, etc.）缓存文件保存位置。包括 `_cacache/`（内容寻址的 tarball 与元数据）、`_logs/`（调试日志）、`_npx/`（npx 临时装的包）
 
 ## 配置文件详解
 
@@ -54,6 +61,8 @@ store-dir 说明：
 ## 安装 pnpm
 
 使用 `corepack enable` 指令启用 pnpm
+
+若不使用 corepack （nodejs 25 版本没有 corepack 包），则使用 `sudo env "PATH=$PATH" npm install -g pnpm@latest` 安装
 
 配置镜像源：
 

@@ -48,6 +48,8 @@ https://github.com/coreyhaines31/marketingskills
 
 - [公众号，Karpathy 亲手终结了RAG的草莽时代](https://mp.weixin.qq.com/s/y0JLrC_Af9X0cA_t08ymjg)
 
+[盘点外网AI高手的Skills，解读Matt跟土豆姐AI核心思想](https://www.bilibili.com/video/BV1vfyczoE7U)
+
 # Tool calling
 
 **Tool calling(工具调用)**，它使 LLM(大型语言模型) 能够以结构化的方式和外部系统（可执行程序、API、etc.）进行交互。
@@ -90,6 +92,7 @@ https://github.com/coreyhaines31/marketingskills
 >
 > - [GitHub 项目，anthropics/skills](https://github.com/anthropics/skills) - 2025-10-16 第一次提交
 > - [官网](https://agentskills.io/)
+
 
 # 记忆
 

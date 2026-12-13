@@ -29,11 +29,10 @@ Browser 和 Node.js 都是 ECMAScript 的运行时环境，但是这两者可以
 从[官网](https://nodejs.org/zh-cn/download/)下载 Linux 版的 `.tar.xg` 包，并解压
 
 ```bash
-export NodejsVersion="v24.21.0"
+export NodejsVersion="v26.15.0"
 wget https://nodejs.org/dist/${NodejsVersion}/node-${NodejsVersion}-linux-x64.tar.xz
 sudo tar -xvf node-${NodejsVersion}-linux-x64.tar.xz -C /usr/local/
-
-sudo mv /usr/local/node-${NodejsVersion}-linux-x64 /usr/local/nodejs
+sudo ln -s /usr/local/node-${NodejsVersion}-linux-x64 /usr/local/nodejs
 ```
 
 配置环境变量
@@ -147,6 +146,12 @@ $ tree -L 2 -F
 > 参考：
 >
 > - [GitHub 项目，nodejs/corepack](https://github.com/nodejs/corepack)
+
+> [!Attention] v25.8.0 版本开始，Node.js 官方发行版不再附带 Corepack
+>
+> https://nodejs.org/download/release/v25.8.0/docs/api/corepack.html
+>
+> [投票说明](https://github.com/nodejs/TSC/pull/1527)
 
 Corepack 是一个零运行时依赖的 Node.js 脚本，充当 Node.js 项目与包管理器（e.g. [NPM](/docs/2.编程/高级编程语言/ECMAScript/ECMAScript%20工具/NPM.md)、Yarn、etc.）之间的桥梁。
 

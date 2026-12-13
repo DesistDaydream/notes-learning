@@ -92,6 +92,8 @@ weight: 100
 >
 > - [GitHub 项目，containers/bubblewrap](https://github.com/containers/bubblewrap)
 
+Bubblewrap(简称 bwrap)
+
 最初的 bubblewrap 代码存在于用户命名空间之前 - 它继承了 xdg-app helper 的代码，而 又远远地源自 [linux-user-chroot](https://git.gnome.org/browse/linux-user-chroot)
 
-有些 AI [Agent](/docs/12.AI/Agent/Agent.md) （e.g. Deepseek Harness、etc.）在 Linux 中运行，会调用 bubblewrap 开启沙箱来运行某些命令。
+有些 AI [Agent](/docs/12.AI/Agent/Agent.md) （e.g. [Deepseek Harness](docs/12.AI/Agent/Deepseek%20Harness.md)、etc.）在 Linux 中运行，会调用 bubblewrap 开启沙箱来运行某些命令。

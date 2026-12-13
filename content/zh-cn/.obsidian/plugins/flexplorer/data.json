@@ -5,6 +5,7 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "design",
         "_index.md",
         "about",
         "blog",
@@ -4186,7 +4187,7 @@
       "customOrder": [
         "_index.md",
         "NPM.md",
-        "npmrc 配置文件.md",
+        "npmrc.md",
         "更多包管理工具.md",
         "Vite.md",
         "代码格式化.md"
@@ -4202,13 +4203,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1791717525142,
-      "mtime": 1791898971146
-    },
-    "docs/2.编程/高级编程语言/ECMAScript/ECMAScript 工具/npmrc 配置文件.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1785157482504,
-      "mtime": 1785157482504
+      "mtime": 1797174248463
     },
     "docs/2.编程/高级编程语言/ECMAScript/ECMAScript 工具/更多包管理工具.md": {
       "isPinned": false,
@@ -19291,7 +19286,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1791717525143,
-      "mtime": 1791717525143
+      "mtime": 1797166736418
     },
     "docs/12.AI/Prompt": {
       "isPinned": false,
@@ -19493,6 +19488,56 @@
       "isHidden": false,
       "ctime": 1778067852571,
       "mtime": 1796829439644
+    },
+    "docs/2.编程/高级编程语言/ECMAScript/ECMAScript 工具/npmrc.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1785157482504,
+      "mtime": 1785157482504
+    },
+    "design": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "baseline",
+        "decisions",
+        "features"
+      ]
+    },
+    "design/baseline": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": []
+    },
+    "design/decisions": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": []
+    },
+    "design/features": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "_template"
+      ]
+    },
+    "design/features/_template": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "shots"
+      ]
+    },
+    "design/features/_template/shots": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": []
     }
   },
   "showHidden": false,
@@ -19500,5 +19545,8 @@
   "newItemPlacement": "top",
   "copyPlacement": "above",
   "persistOrderOnCreateDelete": true,
+  "trackFileTimestamps": true,
+  "showFolderSortIndicators": true,
+  "defaultSortOrder": "custom",
   "debugMode": false
 }

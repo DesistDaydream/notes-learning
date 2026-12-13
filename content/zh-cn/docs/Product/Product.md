@@ -18,3 +18,29 @@ weight: 1
 产品基本要素：[PRD](/obsidian_template/PRD.md)
 
 **Technical Design Document(技术设计文档，简称 TDD)** / **Technical Requirements Document(技术需求文档，简称 TRD)** 
+
+# 最佳实践
+
+poteto(土豆姐)
+
+- https://github.com/cursor/plugins/tree/main/pstack/skills
+
+Matt Pocock
+
+- https://github.com/mattpocock/skills
+- tips: grilling 可以用来扩展思路，明确需求。如果想使用的时候出现可交互的选项，需要让 Agent 以 `/plan` 模型运行；
+- to-tickets 可以用来拆解任务
+
+# TODO
+
+https://www.bilibili.com/video/BV1vfyczoE7U
+
+需求设计
+
+- 能说清需求
+- 说不清需求
+
+计划实施
+
+复盘审核
+
