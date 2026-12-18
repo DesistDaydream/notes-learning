@@ -24,12 +24,14 @@ weight: 1
 poteto(土豆姐)
 
 - https://github.com/cursor/plugins/tree/main/pstack/skills
+    - in-your-own-words # 能说清楚需求时使用，让 AI 复述一遍需求，以便确认 AI 理解的是否与自己所想一致。
 
 Matt Pocock
 
 - https://github.com/mattpocock/skills
-- tips: grilling 可以用来扩展思路，明确需求。如果想使用的时候出现可交互的选项，需要让 Agent 以 `/plan` 模型运行；
-- to-tickets 可以用来拆解任务
+    - 
+    - grilling # 说不清需求时使用，可以用来理清思路，明确需求。如果想使用的时候出现可交互的选项，需要让 Agent 以 `/plan` 模型运行；
+    - to-tickets # 可以用来拆解任务
 
 # TODO
 
