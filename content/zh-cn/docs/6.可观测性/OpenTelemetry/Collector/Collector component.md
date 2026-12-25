@@ -307,3 +307,18 @@ Flags: 0
 可以看到，Attributes 生成了 type_code，且 Resource attributes 中多了 type_code
 
 > Notes: 可以把 copy 改为 move，把 type_code 从 Attributes 移到 Resource attributes。避免某些程序（e.g. Loki）读两遍
+
+# Observers 机制
+
+https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/extension/observer
+
+**Observers(观察器)** 从发现源（e.g. Kubernetes API、Docker 守护程序或本地主机）读取元数据，并将其作为端点变量（e.g. labels, annotations, names, hosts, ports）暴露给[receiver_creator(接收器创建者)](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/receiver/receivercreator/README.md)。receiver_creator 可以在规则和其启动的接收器的配置中使用这些值，并且这些接收器以与收集器相同的权限运行。
+
+> [!Tip] 个人理解：这是 OtelCol 的 [ServiceDiscovery](docs/8.通用技术/ServiceDiscovery/ServiceDiscovery.md) 机制，可以动态得发现 Receiver
+>
+> 截至 2026-12-25，已实现如下这些 Observers
+>
+> - [docker_observer](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/observer/dockerobserver/README.md)
+> - [ecs_observer](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/observer/ecsobserver/README.md)
+> - [host_observer](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/observer/hostobserver/README.md)
+> - [k8s_observer](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/observer/k8sobserver/README.md)
