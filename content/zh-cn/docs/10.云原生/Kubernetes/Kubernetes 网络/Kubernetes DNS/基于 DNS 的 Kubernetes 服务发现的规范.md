@@ -1,6 +1,10 @@
 ---
 title: 基于 DNS 的 Kubernetes 服务发现的规范
 weight: 20
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 网络/Kubernetes DNS/Kubernetes DNS|Kubernetes DNS]]"
 ---
 
 # 概述

@@ -1,6 +1,11 @@
 ---
 title: Etcd
 weight: 1
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/5.数据存储/数据库/键值数据/Etcd/Etcd|Etcd]]"
+  - "[[docs/10.云原生/Kubernetes/Kubernetes|Kubernetes]]"
 ---
 
 

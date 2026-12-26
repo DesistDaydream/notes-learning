@@ -1,6 +1,10 @@
 ---
 title: Net-SNMP
 weight: 1
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Metrics/Net-SNMP/Net-SNMP|Net-SNMP]]"
 ---
 
 # 概述

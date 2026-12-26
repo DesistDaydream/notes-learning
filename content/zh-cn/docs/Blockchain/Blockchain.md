@@ -1,6 +1,9 @@
 ---
 title: Blockchain
 weight: 1
+categories: []
+subjects:
+  - "[[docs/Blockchain/Blockchain|Blockchain]]"
 ---
 
 # 概述

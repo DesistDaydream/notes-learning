@@ -1,6 +1,9 @@
 ---
 title: Architecture
 weight: 1
+categories: []
+subjects:
+  - "[[docs/8.通用技术/Architecture/Architecture|Architecture]]"
 ---
 
 # 概述

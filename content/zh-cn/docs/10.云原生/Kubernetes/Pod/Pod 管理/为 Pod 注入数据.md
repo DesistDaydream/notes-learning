@@ -1,5 +1,9 @@
 ---
 title: 为 Pod 注入数据
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Pod/Pod|Pod]]"
 ---
 
 # 概述

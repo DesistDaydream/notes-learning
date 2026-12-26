@@ -1,6 +1,10 @@
 ---
 title: "Network"
 weight: 3
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Virtualization implementation/虚拟化管理/Libvirt/Libvirt|Libvirt]]"
 ---
 
 # 概述

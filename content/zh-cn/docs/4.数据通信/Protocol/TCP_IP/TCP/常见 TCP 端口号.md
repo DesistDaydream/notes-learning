@@ -1,5 +1,9 @@
 ---
 title: 常见 TCP 端口号
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Protocol/TCP_IP/TCP/TCP|TCP]]"
 ---
 
 # Socket 网络端口含义

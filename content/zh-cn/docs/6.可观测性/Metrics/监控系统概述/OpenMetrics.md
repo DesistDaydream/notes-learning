@@ -1,6 +1,10 @@
 ---
 title: OpenMetrics
 weight: 20
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Metrics/监控系统概述/OpenMetrics|OpenMetrics]]"
 ---
 
 # 概述

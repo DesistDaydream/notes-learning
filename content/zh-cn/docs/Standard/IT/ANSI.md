@@ -1,6 +1,9 @@
 ---
 title: "ANSI"
 weight: 1
+categories: []
+subjects:
+  - "[[docs/Standard/IT/ANSI|ANSI]]"
 ---
 
 # 概述

@@ -1,5 +1,9 @@
 ---
 title: K8s 集群稳定性：LIST 请求源码分析、性能评估与大规模基础服务部署调优
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes|Kubernetes]]"
 ---
 
 # 概述

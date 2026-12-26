@@ -1,5 +1,9 @@
 ---
 title: Docker 获取 parent 逻辑
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Containerization implementation/Docker/Docker|Docker]]"
 ---
 
 每次 kubelet 获取镜像列表时，docker 都会获取一遍镜像的 parent

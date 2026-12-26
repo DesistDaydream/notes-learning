@@ -2,6 +2,10 @@
 title: DPDK
 weight: 1
 date: 2024-03-01T00:00:00
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/DPDK/DPDK|DPDK]]"
 ---
 
 # 概述

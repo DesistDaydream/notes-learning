@@ -1,8 +1,11 @@
 ---
 title: Data Model(数据模型)
 weight: 20
-tags:
-  - 时间序列数据
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/6.可观测性/Metrics/Prometheus/Prometheus|Prometheus]]"
 ---
 
 # 概述

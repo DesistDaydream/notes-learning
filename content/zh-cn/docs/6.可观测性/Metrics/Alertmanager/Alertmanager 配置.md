@@ -1,6 +1,10 @@
 ---
 title: Alertmanager 配置
 weight: 2
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Metrics/Alertmanager/Alertmanager|Alertmanager]]"
 ---
 
 # 概述

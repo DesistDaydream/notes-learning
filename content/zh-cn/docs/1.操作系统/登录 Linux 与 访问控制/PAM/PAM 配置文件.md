@@ -1,6 +1,10 @@
 ---
 title: PAM 配置文件
 weight: 20
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/登录 Linux 与 访问控制/PAM/PAM|PAM]]"
 ---
 
 # 概述

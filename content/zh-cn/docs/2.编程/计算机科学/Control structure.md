@@ -1,6 +1,10 @@
 ---
 title: Control structure
 weight: 5
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/计算机科学/Control structure|Control structure]]"
 ---
 
 # 概述

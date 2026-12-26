@@ -1,6 +1,10 @@
 ---
 title: Peripheral
 weight: 1
+categories:
+  - "[[Categories/计算机|计算机]]"
+subjects:
+  - "[[docs/0.计算机/Peripheral/Peripheral|Peripheral]]"
 ---
 
 # 概述

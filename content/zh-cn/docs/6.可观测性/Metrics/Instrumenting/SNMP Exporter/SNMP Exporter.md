@@ -1,6 +1,10 @@
 ---
 title: SNMP Exporter
 weight: 1
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Metrics/Instrumenting/SNMP Exporter/SNMP Exporter|SNMP Exporter]]"
 ---
 
 # 概述

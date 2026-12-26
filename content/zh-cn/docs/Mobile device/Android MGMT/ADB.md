@@ -1,6 +1,9 @@
 ---
 title: ADB
 weight: 4
+categories: []
+subjects:
+  - "[[docs/Mobile device/Android|Android]]"
 ---
 
 # 概述

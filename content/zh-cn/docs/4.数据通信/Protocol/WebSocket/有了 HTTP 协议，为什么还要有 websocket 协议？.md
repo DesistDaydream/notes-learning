@@ -1,6 +1,10 @@
 ---
 title: 有了 HTTP 协议，为什么还要有 websocket 协议？
 source: https://mp.weixin.qq.com/s/AVPFsIMaXbR2_lGAx76RNQ
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Protocol/WebSocket/WebSocket|WebSocket]]"
 ---
 
 平时我们打开网页，比如购物网站某宝。都是点一下「列表商品」，跳转一下网页就到了「商品详情」。

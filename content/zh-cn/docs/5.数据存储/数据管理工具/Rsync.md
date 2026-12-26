@@ -1,6 +1,10 @@
 ---
 title: "Rsync"
 weight: 20
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/数据管理工具/Rsync|Rsync]]"
 ---
 
 # 概述

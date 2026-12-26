@@ -1,5 +1,9 @@
 ---
 title: kubectl top 命令解析
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes|Kubernetes]]"
 ---
 
 原文链接：<http://www.xuyasong.com/?p=1781>

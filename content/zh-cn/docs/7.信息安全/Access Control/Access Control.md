@@ -1,6 +1,10 @@
 ---
 title: Access Control
 weight: 1
+categories:
+  - "[[Categories/信息安全|信息安全]]"
+subjects:
+  - "[[docs/7.信息安全/Access Control/Access Control|Access Control]]"
 ---
 
 # 概述

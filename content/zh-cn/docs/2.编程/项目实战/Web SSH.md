@@ -1,6 +1,9 @@
 ---
 title: "Web SSH"
 weight: 20
+categories:
+  - "[[Categories/编程|编程]]"
+subjects: []
 ---
 
 # 概述

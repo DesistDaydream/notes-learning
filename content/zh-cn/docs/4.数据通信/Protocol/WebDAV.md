@@ -1,6 +1,10 @@
 ---
 title: WebDAV
 weight: 20
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Protocol/WebDAV|WebDAV]]"
 ---
 
 # 概述

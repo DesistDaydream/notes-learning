@@ -1,6 +1,10 @@
 ---
 title: 中间人攻击与HTTPS抓包
 weight: 20
+categories:
+  - "[[Categories/信息安全|信息安全]]"
+subjects:
+  - "[[docs/7.信息安全/中间人攻击与HTTPS抓包|中间人攻击与HTTPS抓包]]"
 ---
 
 # 概述

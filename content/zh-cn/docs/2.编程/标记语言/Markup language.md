@@ -1,6 +1,10 @@
 ---
 title: Markup language
 weight: 20
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/标记语言/Markup language|Markup language]]"
 ---
 
 # 概述

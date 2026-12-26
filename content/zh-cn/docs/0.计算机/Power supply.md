@@ -2,6 +2,10 @@
 title: Power supply
 created: 2026-09-06T21:10
 weight: 101
+categories:
+  - "[[Categories/计算机|计算机]]"
+subjects:
+  - "[[docs/0.计算机/Power supply|Power supply]]"
 ---
 
 # 概述

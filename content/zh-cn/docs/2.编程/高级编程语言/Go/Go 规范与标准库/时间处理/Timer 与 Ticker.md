@@ -1,5 +1,9 @@
 ---
 title: Timer 与 Ticker
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/Go/Go|Go]]"
 ---
 
 我们经常需要在未来某个时间点运行代码、或者每隔一定时间重复运行代码。Go 内置的 Timer 与 Ticker 特性让就可以实现这些功能。

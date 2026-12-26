@@ -1,5 +1,9 @@
 ---
 title: sudoers 配置详解
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/登录 Linux 与 访问控制/su 与  sudo/su 与  sudo|su 与  sudo]]"
 ---
 
 # 概述

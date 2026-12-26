@@ -1,6 +1,9 @@
 ---
 title: Glossary
 weight: 2
+categories: []
+subjects:
+  - "[[docs/Standard/Standard|Standard]]"
 ---
 
 # 概述

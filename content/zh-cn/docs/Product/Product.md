@@ -2,6 +2,10 @@
 title: Product
 created: 2026-10-30T14:32
 weight: 1
+categories:
+  - "[[Categories/Product|Product]]"
+subjects:
+  - "[[docs/Product/Product|Product]]"
 ---
 
 # 概述

@@ -2,6 +2,10 @@
 title: "Data compression"
 created: "2026-10-04T11:24"
 weight: 100
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/Archive file/Data compression|Data compression]]"
 ---
 
 # 概述

@@ -1,5 +1,9 @@
 ---
 title: sysctl
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Linux 管理/Linux 系统管理工具/procps 工具集|procps 工具集]]"
 ---
 
 # 概述

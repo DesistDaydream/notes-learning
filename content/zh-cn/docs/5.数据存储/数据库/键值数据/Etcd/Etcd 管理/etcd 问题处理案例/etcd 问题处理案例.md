@@ -1,5 +1,9 @@
 ---
 title: etcd 问题处理案例
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/数据库/键值数据/Etcd/Etcd|Etcd]]"
 ---
 
 

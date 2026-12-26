@@ -3,6 +3,10 @@ title: Netcat
 weight: 20
 tags:
   - Network_analyzer
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Utility/Netcat|Netcat]]"
 ---
 
 # 概述

@@ -1,6 +1,10 @@
 ---
 title: events 模块指令
 weight: 3
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Nginx/Nginx|Nginx]]"
 ---
 
 # 概述

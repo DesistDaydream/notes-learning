@@ -2,6 +2,10 @@
 title: Rust 环境安装与使用
 created: 2026-08-06T09:44
 weight: 1
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/Rust/Rust|Rust]]"
 ---
 
 # 概述

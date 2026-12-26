@@ -1,5 +1,9 @@
 ---
 title: GO中间件(Middleware )
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/Go/Go|Go]]"
 ---
 
 原文链接：[GO 中间件 (Middleware) - SegmentFault 思否](https://segmentfault.com/a/1190000018819804)

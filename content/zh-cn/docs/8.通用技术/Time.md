@@ -1,6 +1,9 @@
 ---
 title: Time
 weight: 20
+categories: []
+subjects:
+  - "[[docs/8.通用技术/Time|Time]]"
 ---
 
 # 概述

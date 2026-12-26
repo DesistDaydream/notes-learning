@@ -1,6 +1,10 @@
 ---
 title: Hugging Face
 weight: 70
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/Hugging Face|Hugging Face]]"
 ---
 
 # 概述

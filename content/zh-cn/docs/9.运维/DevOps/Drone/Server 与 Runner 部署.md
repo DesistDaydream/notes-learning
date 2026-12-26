@@ -1,5 +1,9 @@
 ---
 title: Server 与 Runner 部署
+categories:
+  - "[[Categories/运维|运维]]"
+subjects:
+  - "[[docs/9.运维/DevOps/Drone/Drone|Drone]]"
 ---
 
 # GitHub Server

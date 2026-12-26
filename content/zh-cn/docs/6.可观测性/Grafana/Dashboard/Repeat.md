@@ -2,6 +2,10 @@
 title: Repeat
 created: 2026-05-28T23:54
 weight: 100
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Grafana/Grafana|Grafana]]"
 ---
 
 # 概述

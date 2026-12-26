@@ -1,6 +1,10 @@
 ---
 title: AI MGMT
 weight: 1
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/AI MGMT/AI MGMT|AI MGMT]]"
 ---
 
 # 概述

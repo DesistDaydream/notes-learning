@@ -1,5 +1,9 @@
 ---
 title: trace 子命令
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Linux 管理/Linux 系统管理工具/perf 性能分析工具/perf 性能分析工具|perf 性能分析工具]]"
 ---
 
 ## 概述

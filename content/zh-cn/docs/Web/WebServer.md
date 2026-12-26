@@ -1,6 +1,10 @@
 ---
 title: WebServer
 weight: 20
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/WebServer|WebServer]]"
 ---
 
 # 概述

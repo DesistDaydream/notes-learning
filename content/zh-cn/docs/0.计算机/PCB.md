@@ -2,6 +2,10 @@
 title: "PCB"
 created: "2026-08-19T21:05"
 weight: 100
+categories:
+  - "[[Categories/计算机|计算机]]"
+subjects:
+  - "[[docs/0.计算机/PCB|PCB]]"
 ---
 
 # 概述

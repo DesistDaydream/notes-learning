@@ -1,5 +1,9 @@
 ---
 title: HTTP 的实现
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Protocol/HTTP/HTTP|HTTP]]"
 ---
 
 HTTP 服务器的程序(想提供 web 服务必须要安装一下程序中的一个)

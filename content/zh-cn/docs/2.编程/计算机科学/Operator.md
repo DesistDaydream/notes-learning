@@ -1,6 +1,10 @@
 ---
 title: Operator
 weight: 3
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/计算机科学/Operator|Operator]]"
 ---
 # 概述
 

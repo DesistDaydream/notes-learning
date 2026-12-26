@@ -1,6 +1,10 @@
 ---
 title: Python 模块与包
 weight: 2
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/Python/Python|Python]]"
 ---
 
 > [!Done] 信 [UV](/docs/2.编程/高级编程语言/Python/Python工具/UV.md) 得永生

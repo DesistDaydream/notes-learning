@@ -1,6 +1,10 @@
 ---
 title: "Audit 日志文件详解"
 weight: 20
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/系统审计/Audit|Audit]]"
 ---
 
 # 概述

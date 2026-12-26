@@ -1,6 +1,10 @@
 ---
 title: Dataset
 weight: 20
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/计算机视觉/计算机视觉|计算机视觉]]"
 ---
 
 # 概述

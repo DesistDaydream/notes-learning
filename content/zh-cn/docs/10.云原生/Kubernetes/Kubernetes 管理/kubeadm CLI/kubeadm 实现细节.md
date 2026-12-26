@@ -1,6 +1,10 @@
 ---
 title: kubeadm 实现细节
 weight: 4
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 开发/源码解析/Kubeadm|Kubeadm]]"
 ---
 
 # 概述

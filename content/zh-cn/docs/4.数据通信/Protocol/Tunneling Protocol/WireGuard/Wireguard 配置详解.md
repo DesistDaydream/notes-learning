@@ -1,5 +1,9 @@
 ---
 title: Wireguard配置详解
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Protocol/Tunneling Protocol/WireGuard/WireGuard|WireGuard]]"
 ---
 
 # 概述

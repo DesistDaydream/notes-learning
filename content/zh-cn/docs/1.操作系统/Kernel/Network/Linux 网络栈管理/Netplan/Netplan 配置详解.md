@@ -1,5 +1,9 @@
 ---
 title: Netplan 配置详解
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Kernel/Network/Linux 网络栈管理/Netplan/Netplan|Netplan]]"
 ---
 
 # 概述

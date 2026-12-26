@@ -1,6 +1,10 @@
 ---
 title: CSI
 weight: 1
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 存储/CSI/CSI|CSI]]"
 ---
 
 # 概述

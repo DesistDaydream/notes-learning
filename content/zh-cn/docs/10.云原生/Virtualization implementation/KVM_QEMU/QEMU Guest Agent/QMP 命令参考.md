@@ -1,5 +1,9 @@
 ---
 title: QMP 命令参考
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Virtualization implementation/KVM_QEMU/QEMU Guest Agent/QEMU Guest Agent|QEMU Guest Agent]]"
 ---
 
 # 概述

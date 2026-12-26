@@ -1,5 +1,9 @@
 ---
 title: 基于 IPVS 的集群内负载平衡深入探讨
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 网络/kube-proxy/kube-proxy|kube-proxy]]"
 ---
 
 参考：

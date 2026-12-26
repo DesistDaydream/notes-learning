@@ -1,6 +1,10 @@
 ---
 title: dell硬件监控OMSA
 weight: 50
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Metrics/dell硬件监控OMSA|dell硬件监控OMSA]]"
 ---
 
 # OMSA（全称 Openmanage Server Administrator),是戴尔公司自主研发的 IT 系统管理解决方案

@@ -1,5 +1,9 @@
 ---
 title: Ceph 命令行工具
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/存储/存储的基础设施架构/分布式存储/Ceph/Ceph|Ceph]]"
 ---
 
 # 概述

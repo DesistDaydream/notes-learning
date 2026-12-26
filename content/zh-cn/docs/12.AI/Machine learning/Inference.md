@@ -2,6 +2,10 @@
 title: Inference
 created: 2026-03-28T11:09
 weight: 24
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/Machine learning/Machine learning|Machine learning]]"
 ---
 
 # 概述

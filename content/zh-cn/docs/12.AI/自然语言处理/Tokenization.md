@@ -2,6 +2,10 @@
 title: "Tokenizer"
 created: "2026-04-13T13:30"
 weight: 100
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/自然语言处理/自然语言处理|自然语言处理]]"
 ---
 
 # 概述

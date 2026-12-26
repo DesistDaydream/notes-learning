@@ -1,5 +1,9 @@
 ---
 title: 通过pprof监控docker
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/Go/Go 工具/pprof/pprof|pprof]]"
 ---
 
 debug 模式启动 docker

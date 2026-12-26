@@ -1,5 +1,9 @@
 ---
 title: TCPDump Capture HTTP GET/POST requests
+categories:
+  - "[[Categories/信息安全|信息安全]]"
+subjects:
+  - "[[docs/7.信息安全/Packet analyzer/TCPDump/TCPDump|TCPDump]]"
 ---
 
 原文链接：<https://www.middlewareinventory.com/blog/tcpdump-capture-http-get-post-requests-apache-weblogic-websphere/>

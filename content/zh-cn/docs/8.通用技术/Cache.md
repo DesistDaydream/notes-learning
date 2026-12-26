@@ -1,6 +1,9 @@
 ---
 title: "Cache"
 weight: 20
+categories: []
+subjects:
+  - "[[docs/8.通用技术/Cache|Cache]]"
 ---
 
 # 概述

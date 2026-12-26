@@ -1,5 +1,9 @@
 ---
 title: Grafana数据模型
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Grafana/Grafana|Grafana]]"
 ---
 
 # 概述

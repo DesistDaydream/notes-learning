@@ -1,6 +1,10 @@
 ---
 title: Graph Library
 weight: 111
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/DPDK/DPDK|DPDK]]"
 ---
 
 # 概述

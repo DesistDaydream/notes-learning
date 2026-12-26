@@ -2,6 +2,10 @@
 title: NAT 穿透是如何工作的：技术原理及企业级实践
 source: https://arthurchiao.art/blog/how-nat-traversal-works-zh/
 weight: 20
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/NAT/NAT|NAT]]"
 ---
 
 ## 译者序

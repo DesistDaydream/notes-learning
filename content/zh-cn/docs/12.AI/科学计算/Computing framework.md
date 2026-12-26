@@ -2,6 +2,10 @@
 title: Computing framework
 created: 2026-05-12T21:10
 weight: 50
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/12.AI|12.AI]]"
 ---
 
 # 概述

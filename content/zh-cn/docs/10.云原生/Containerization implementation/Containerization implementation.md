@@ -7,6 +7,10 @@ tags:
   - kata
   - docker
   - containerd
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Containerization implementation/Containerization implementation|Containerization implementation]]"
 ---
 
 # 概述

@@ -1,5 +1,9 @@
 ---
 title: net 包中的 HTTP
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/Go/Go|Go]]"
 ---
 
 # 概述

@@ -1,5 +1,9 @@
 ---
 title: docker 的 MountFlags=slave 与 live-restore 冲突问题
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Containerization implementation/Docker/Docker|Docker]]"
 ---
 
 [Pod 一直停留在 Terminating 状态，我等得花儿都谢了~](https://mp.weixin.qq.com/s/F-yE0ORbPvoBaLqqG1anWw)

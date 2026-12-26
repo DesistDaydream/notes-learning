@@ -29,6 +29,9 @@
     "created": "datetime",
     "date": "datetime",
     "excalidraw-anchors": "multitext",
-    "excalidraw-thumbnail": "text"
+    "excalidraw-thumbnail": "text",
+    "categories": "multitext",
+    "subjects": "multitext",
+    "language": "multitext"
   }
 }

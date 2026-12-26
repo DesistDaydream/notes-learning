@@ -2,6 +2,10 @@
 title: Computer cooling
 weight: 30
 created: 2026-08-19T21:54
+categories:
+  - "[[Categories/计算机|计算机]]"
+subjects:
+  - "[[docs/0.计算机/Computer cooling|Computer cooling]]"
 ---
 
 # 概述

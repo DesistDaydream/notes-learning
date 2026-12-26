@@ -1,6 +1,9 @@
 ---
 title: UUID 与 ULID
 weight: 100
+categories: []
+subjects:
+  - "[[docs/8.通用技术/UUID 与 ULID|UUID 与 ULID]]"
 ---
 
 # 概述

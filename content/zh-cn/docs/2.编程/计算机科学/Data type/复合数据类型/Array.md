@@ -1,6 +1,10 @@
 ---
 title: Array
 weight: 20
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/计算机科学/Data type/复合数据类型/复合数据类型|复合数据类型]]"
 ---
 
 # 概述

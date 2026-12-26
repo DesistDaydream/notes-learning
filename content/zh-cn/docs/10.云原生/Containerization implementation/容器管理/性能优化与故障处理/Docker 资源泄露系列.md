@@ -1,5 +1,9 @@
 ---
 title: Docker 资源泄露系列
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Containerization implementation/Docker/Docker|Docker]]"
 ---
 
 原文连接：

@@ -2,6 +2,10 @@
 title: "RustFS"
 created: "2026-09-21T09:47"
 weight: 100
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/存储/存储的基础设施架构/分布式存储/RustFS|RustFS]]"
 ---
 
 # 概述

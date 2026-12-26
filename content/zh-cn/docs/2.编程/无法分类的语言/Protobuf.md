@@ -1,5 +1,9 @@
 ---
 title: Protobuf
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/无法分类的语言/Protobuf|Protobuf]]"
 ---
 
 # 概述

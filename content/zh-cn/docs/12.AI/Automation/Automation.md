@@ -1,6 +1,10 @@
 ---
 title: Automation
 weight: 1
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/Automation/Automation|Automation]]"
 ---
 
 # 概述

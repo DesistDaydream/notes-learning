@@ -1,5 +1,9 @@
 ---
 title: StorageClass Manifest 详解
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 存储/Storage Classes(存储类)/Storage Classes(存储类)|Storage Classes(存储类)]]"
 ---
 
 # 概述

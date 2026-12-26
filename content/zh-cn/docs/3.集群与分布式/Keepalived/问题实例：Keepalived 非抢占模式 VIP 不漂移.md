@@ -1,6 +1,10 @@
 ---
 title: 问题实例：Keepalived 非抢占模式 VIP 不漂移
 weight: 100
+categories:
+  - "[[Categories/集群与分布式|集群与分布式]]"
+subjects:
+  - "[[docs/3.集群与分布式/Keepalived/Keepalived|Keepalived]]"
 ---
 
 # 概述

@@ -1,6 +1,9 @@
 ---
 title: Android 开发
 weight: 3
+categories: []
+subjects:
+  - "[[docs/Mobile device/Android|Android]]"
 ---
 
 # 概述

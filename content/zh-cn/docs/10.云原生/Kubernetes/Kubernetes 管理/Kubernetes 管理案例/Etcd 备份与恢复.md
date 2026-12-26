@@ -1,5 +1,9 @@
 ---
 title: Etcd 备份与恢复
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Etcd/Etcd|Etcd]]"
 ---
 
 系统环境：

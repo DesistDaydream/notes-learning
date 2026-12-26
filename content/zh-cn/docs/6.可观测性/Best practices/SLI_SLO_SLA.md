@@ -2,6 +2,10 @@
 title: SLI/SLO/SLA
 created: 2026-07-27T11:26
 weight: 100
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Best practices/SLI_SLO_SLA|SLI_SLO_SLA]]"
 ---
 
 # 概述

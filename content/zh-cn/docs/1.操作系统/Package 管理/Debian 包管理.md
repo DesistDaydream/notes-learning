@@ -1,5 +1,9 @@
 ---
 title: "Debian 包管理"
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Operating system/Unix-like OS/Debian 与 Ubuntu|Debian 与 Ubuntu]]"
 ---
 
 # 概述

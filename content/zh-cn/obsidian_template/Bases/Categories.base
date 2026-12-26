@@ -1,0 +1,87 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.basename != "_index"
+    - or:
+        - file.inFolder("Categories")
+        - file.inFolder("docs")
+formulas:
+  上一级: list(categories).map(value.asFile().properties.categories).flat().filter(value != null).map(link(value.slice(2, -2).split("|")[0])).unique()
+  上两级: formula.上一级.map(value.asFile().properties.categories).flat().filter(value != null).map(link(value.slice(2, -2).split("|")[0])).unique()
+  上三级: formula.上两级.map(value.asFile().properties.categories).flat().filter(value != null).map(link(value.slice(2, -2).split("|")[0])).unique()
+properties:
+  note.language:
+    displayName: 编程语言
+  file.name:
+    displayName: 名称
+  note.categories:
+    displayName: 直接分类
+  note.subjects:
+    displayName: 主体
+views:
+  - type: table
+    name: 分类路径
+    groupBy:
+      property: formula.上一级
+      direction: ASC
+    order:
+      - file.name
+      - categories
+      - formula.上一级
+      - formula.上两级
+      - formula.上三级
+    sort:
+      - property: formula.上一级
+        direction: DESC
+    columnSize:
+      file.name: 280
+  - type: table
+    name: 直接成员
+    filters:
+      or:
+        - this.file.ext == "base"
+        - list(categories).contains(this)
+    order:
+      - file.name
+      - categories
+      - subjects
+      - file.ctime
+      - file.mtime
+      - file.path
+    sort:
+      - property: categories
+        direction: DESC
+  - type: table
+    name: 含下三级
+    filters:
+      and:
+        - file.inFolder("docs")
+        - or:
+            - this.file.ext == "base"
+            - list(categories).contains(this)
+            - formula.上一级.contains(this)
+            - formula.上两级.contains(this)
+            - formula.上三级.contains(this)
+    order:
+      - file.name
+      - categories
+      - formula.上一级
+    sort:
+      - property: file.name
+        direction: DESC
+  - type: table
+    name: AI
+    filters:
+      and:
+        - list(categories).contains(link("Categories/AI"))
+    order:
+      - file.name
+      - categories
+      - subjects
+      - language
+      - file.ctime
+      - file.mtime
+      - file.path
+    sort:
+      - property: categories
+        direction: DESC

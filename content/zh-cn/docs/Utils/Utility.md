@@ -1,6 +1,9 @@
 ---
 title: Utility
 weight: 1
+categories: []
+subjects:
+  - "[[docs/Utils/Utility|Utility]]"
 ---
 
 # 概述

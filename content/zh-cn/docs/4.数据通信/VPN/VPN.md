@@ -2,6 +2,10 @@
 title: VPN
 created: 2026-07-27T17:23
 weight: 1
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/VPN/VPN|VPN]]"
 ---
 
 # 概述

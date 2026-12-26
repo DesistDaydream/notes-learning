@@ -1,6 +1,10 @@
 ---
 title: GitLab
 weight: 1
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/Programming tools/SCM/GitLab/GitLab|GitLab]]"
 ---
 
 

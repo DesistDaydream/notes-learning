@@ -1,5 +1,9 @@
 ---
 title: Rook+Ceph 现存问题
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 存储/CSI/Rook/Rook|Rook]]"
 ---
 
 #

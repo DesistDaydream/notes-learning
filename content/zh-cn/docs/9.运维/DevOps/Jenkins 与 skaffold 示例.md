@@ -1,5 +1,10 @@
 ---
 title: Jenkins 与 skaffold 示例
+categories:
+  - "[[Categories/运维|运维]]"
+subjects:
+  - "[[docs/9.运维/DevOps/Jenkins/Jenkins|Jenkins]]"
+  - "[[docs/9.运维/DevOps/Skaffold/Skaffold|Skaffold]]"
 ---
 
 # 概述

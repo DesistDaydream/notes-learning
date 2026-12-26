@@ -1,5 +1,9 @@
 ---
 title: HTTPS
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Protocol/HTTP/HTTPS/HTTPS|HTTPS]]"
 ---
 
 # 概述

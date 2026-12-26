@@ -1,5 +1,9 @@
 ---
 title: Nginx 作为静态资源服务器配置示例
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Nginx/Nginx|Nginx]]"
 ---
 
 # Nginx 的 location 里面的 root、alias 的使用技巧与区别

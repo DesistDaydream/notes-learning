@@ -1,6 +1,10 @@
 ---
 title: I/O 模型
 weight: 20
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/0.计算机/I_O|I_O]]"
 ---
 
 # 概述

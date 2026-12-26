@@ -1,5 +1,9 @@
 ---
 title: Kubernetes并发控制和资源变更
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes|Kubernetes]]"
 ---
 
 # 概述

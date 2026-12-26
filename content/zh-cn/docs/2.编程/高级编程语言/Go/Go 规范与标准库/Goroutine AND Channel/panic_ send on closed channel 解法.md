@@ -1,5 +1,9 @@
 ---
 title: "panic: send on closed channel 解法"
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/Go/Go|Go]]"
 ---
 
 [golang 为什么没有判断 close 的接口？ - 知乎](https://zhuanlan.zhihu.com/p/297046394)

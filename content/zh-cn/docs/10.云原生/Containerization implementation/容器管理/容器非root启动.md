@@ -1,6 +1,10 @@
 ---
 title: 容器非root启动
 weight: 20
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Containerization implementation/容器管理/容器管理|容器管理]]"
 ---
 
 

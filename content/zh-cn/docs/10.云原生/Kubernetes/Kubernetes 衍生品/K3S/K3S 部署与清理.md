@@ -1,6 +1,10 @@
 ---
 title: K3S 部署与清理
 weight: 2
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 衍生品/K3S/K3S|K3S]]"
 ---
 
 # 概述

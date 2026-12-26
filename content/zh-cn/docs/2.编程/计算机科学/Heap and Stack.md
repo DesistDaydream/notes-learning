@@ -1,6 +1,10 @@
 ---
 title: "Heap and Stack"
 weight: 20
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/计算机科学/Heap and Stack|Heap and Stack]]"
 ---
 
 # 概述

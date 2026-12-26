@@ -1,6 +1,10 @@
 ---
 title: GCC
 weight: 11
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/Programming tools/GCC|GCC]]"
 ---
 
 # 概述

@@ -2,6 +2,10 @@
 title: "Win32 管理工具"
 created: "2026-09-04T15:01"
 weight: 100
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Windows 管理/Windows MGMT|Windows MGMT]]"
 ---
 
 # 概述

@@ -2,6 +2,10 @@
 title: "Tailcat"
 created: "2026-09-20T11:24"
 weight: 100
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Utility/Tailscale/Tailcat|Tailcat]]"
 ---
 
 # 概述

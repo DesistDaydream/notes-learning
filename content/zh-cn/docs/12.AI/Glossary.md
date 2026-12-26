@@ -1,6 +1,10 @@
 ---
 title: Glossary
 weight: 200
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/12.AI|12.AI]]"
 ---
 
 # 概述

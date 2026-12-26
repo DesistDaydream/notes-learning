@@ -1,5 +1,9 @@
 ---
 title: etcdctl user 命令
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/数据库/键值数据/Etcd/Etcd|Etcd]]"
 ---
 
 # etcdctl user COMMAND \[OPTIONS] \[Arguments...] # 用户添加，授予和撤消子命令

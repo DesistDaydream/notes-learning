@@ -1,6 +1,10 @@
 ---
 title: "SDN(软件定义网路)"
 weight: 100
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/SDN(软件定义网路)|SDN(软件定义网路)]]"
 ---
 
 # 概述

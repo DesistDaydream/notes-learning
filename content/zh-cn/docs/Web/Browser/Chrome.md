@@ -3,6 +3,10 @@ title: Chrome
 weight: 3
 tags:
   - cdp
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Browser/Chrome|Chrome]]"
 ---
 
 # 概述

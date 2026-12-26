@@ -1,5 +1,9 @@
 ---
 title: 深入理解Kubernetes Operator
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 扩展/Operator 模式|Operator 模式]]"
 ---
 
 #

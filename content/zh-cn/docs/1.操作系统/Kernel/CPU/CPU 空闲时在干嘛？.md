@@ -1,5 +1,9 @@
 ---
 title: CPU 空闲时在干嘛？
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/0.计算机/CPU/CPU|CPU]]"
 ---
 # 概述
 

@@ -1,5 +1,9 @@
 ---
 title: 关于 Template 的其他说明
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/云原生应用管理/Helm/Helm|Helm]]"
 ---
 
 # 如何 Debug Templates

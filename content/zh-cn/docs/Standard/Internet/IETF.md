@@ -1,5 +1,8 @@
 ---
 title: IETF
+categories: []
+subjects:
+  - "[[docs/Standard/Internet/IETF|IETF]]"
 ---
 
 # 概述

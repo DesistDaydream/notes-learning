@@ -1,5 +1,9 @@
 ---
 title: Docker 架构的演变
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Containerization implementation/Docker/Docker|Docker]]"
 ---
 
 原文链接：<https://blog.csdn.net/csdnnews/article/details/90746002>

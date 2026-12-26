@@ -1,7 +1,12 @@
 ---
-title: "Deepseek Harness"
-created: "2026-09-26T09:42"
+title: Deepseek Harness
+created: 2026-09-26T09:42
 weight: 100
+categories:
+  - "[[Categories/AI|AI]]"
+  - "[[Categories/Product|Product]]"
+subjects:
+  - "[[docs/12.AI/Agent/Deepseek Harness|Deepseek Harness]]"
 ---
 
 # 概述

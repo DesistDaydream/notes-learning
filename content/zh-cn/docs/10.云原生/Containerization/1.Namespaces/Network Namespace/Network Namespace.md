@@ -1,5 +1,9 @@
 ---
 title: Network Namespace
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Containerization/1.Namespaces/1.Namespaces|1.Namespaces]]"
 ---
 
 # 概述

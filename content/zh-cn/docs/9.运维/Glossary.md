@@ -2,6 +2,10 @@
 title: Glossary
 created: 2026-05-18T18:40
 weight: 100
+categories:
+  - "[[Categories/运维|运维]]"
+subjects:
+  - "[[docs/9.运维/Operations|Operations]]"
 ---
 
 # 概述

@@ -1,5 +1,9 @@
 ---
 title: OCI Runtime 规范
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Containerization/OCI/OCI|OCI]]"
 ---
 
 # 概述

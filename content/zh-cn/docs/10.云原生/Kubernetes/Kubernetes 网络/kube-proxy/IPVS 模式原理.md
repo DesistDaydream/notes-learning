@@ -1,5 +1,9 @@
 ---
 title: IPVS 模式原理
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 网络/kube-proxy/kube-proxy|kube-proxy]]"
 ---
 
 原文链接：<https://mp.weixin.qq.com/s/X6EL8GwWoi9_DyvhHL6Mlw>

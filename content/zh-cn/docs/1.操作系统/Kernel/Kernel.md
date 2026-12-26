@@ -1,6 +1,10 @@
 ---
 title: Kernel
 weight: 1
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Kernel/Kernel|Kernel]]"
 ---
 
 # 概述

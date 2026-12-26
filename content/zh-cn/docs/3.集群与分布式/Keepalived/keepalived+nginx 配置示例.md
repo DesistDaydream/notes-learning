@@ -1,6 +1,10 @@
 ---
 title: keepalived+nginx 配置示例
 weight: 21
+categories:
+  - "[[Categories/集群与分布式|集群与分布式]]"
+subjects:
+  - "[[docs/3.集群与分布式/Keepalived/Keepalived|Keepalived]]"
 ---
 
 # 概述

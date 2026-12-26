@@ -1,6 +1,10 @@
 ---
 title: CFSSL
 weight: 20
+categories:
+  - "[[Categories/信息安全|信息安全]]"
+subjects:
+  - "[[docs/7.信息安全/Crypto mgmt/CFSSL|CFSSL]]"
 ---
 
 # 概述

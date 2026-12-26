@@ -1,6 +1,10 @@
 ---
 title: TCPDump
 weight: 1
+categories:
+  - "[[Categories/信息安全|信息安全]]"
+subjects:
+  - "[[docs/7.信息安全/Packet analyzer/TCPDump/TCPDump|TCPDump]]"
 ---
 
 # 概述

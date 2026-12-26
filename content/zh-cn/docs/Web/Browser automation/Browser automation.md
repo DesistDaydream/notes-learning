@@ -1,6 +1,10 @@
 ---
 title: Browser automation
 weight: 1
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Browser automation/Browser automation|Browser automation]]"
 ---
 
 # 概述

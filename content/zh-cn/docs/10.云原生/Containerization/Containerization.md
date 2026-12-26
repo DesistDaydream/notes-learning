@@ -1,6 +1,10 @@
 ---
 title: Containerization
 weight: 1
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Containerization/Containerization|Containerization]]"
 ---
 
 # 概述

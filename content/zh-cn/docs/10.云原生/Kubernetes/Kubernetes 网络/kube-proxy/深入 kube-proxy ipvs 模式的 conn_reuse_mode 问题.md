@@ -1,5 +1,9 @@
 ---
 title: 深入 kube-proxy ipvs 模式的 conn_reuse_mode 问题
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 网络/kube-proxy/kube-proxy|kube-proxy]]"
 ---
 
 在高并发、短连接的场景下，kube-proxy ipvs 存在 rs 删除失败或是延迟高的问题，社区也有不少 Issue 反馈，比如**kube-proxy ipvs conn_reuse_mode setting causes errors with high load from single client**。文本对这些问题进行了梳理，试图介绍产生这些问题的内部原因。由于能力有限，其中涉及内核部分，只能浅尝辄止。

@@ -1,6 +1,10 @@
 ---
 title: Firewalld
 weight: 1
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Kernel/Network/Linux 网络流量控制/Netfilter/Firewalld/Firewalld|Firewalld]]"
 ---
 
 # 概述

@@ -1,5 +1,9 @@
 ---
 title: 这次答应我，一举拿下 I/O 多路复用！
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Kernel/Filesystem/I_O/I_O Multiplexing(输入_输出多路复用)|I_O Multiplexing(输入_输出多路复用)]]"
 ---
 
 参考：[原文链接](https://mp.weixin.qq.com/s/Qpa0qXxuIM8jrBqDaXmVNA)

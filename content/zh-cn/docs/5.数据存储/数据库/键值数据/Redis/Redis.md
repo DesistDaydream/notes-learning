@@ -1,6 +1,10 @@
 ---
 title: Redis
 weight: 1
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/数据库/键值数据/Redis/Redis|Redis]]"
 ---
 
 

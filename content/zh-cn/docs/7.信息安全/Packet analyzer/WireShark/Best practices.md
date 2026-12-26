@@ -1,6 +1,10 @@
 ---
 title: Best practices
 weight: 21
+categories:
+  - "[[Categories/信息安全|信息安全]]"
+subjects:
+  - "[[docs/7.信息安全/Packet analyzer/WireShark/WireShark|WireShark]]"
 ---
 
 # 概述

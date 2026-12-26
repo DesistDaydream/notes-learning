@@ -8,6 +8,10 @@ created: 2025-12-25
 description: "本文主要介绍了由于 ipvs estimation_timer 遍历时间过长导致服务请求抖动或 ping 抖动的排查思路，使用 bpf 技术的 traceicmpsoftirq.py 脚本定位到抖动处理的软中断 CPU 核数，通过 perf top和火焰图分析 CPU 核上的内核态系统占用，从而定位到 ipvs estimation_timer 定时器片遍历问题，并追踪给与基于 kpatch 的 livepath 方案"
 tags:
   - "clippings"
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/3.集群与分布式/LVS/IPVS|IPVS]]"
 ---
 ## 1\. 前言
 

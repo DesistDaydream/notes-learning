@@ -1,5 +1,8 @@
 ---
 title: Agent 与 Proxy
+categories: []
+subjects:
+  - "[[docs/Web/Proxy/Proxy|Proxy]]"
 ---
 
 今天，在阅读 Jolokia 文档的时候，看到其支持两种架构模式： Agent Mode 与 Proxy Mode。从字面上理解，agent 与 proxy 都有代理的意思，那么它们在内涵上到底有什么不同的，值得思考。

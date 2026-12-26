@@ -1,6 +1,10 @@
 ---
 title: ZooKeeper
 weight: 20
+categories:
+  - "[[Categories/集群与分布式|集群与分布式]]"
+subjects:
+  - "[[docs/3.集群与分布式/ZooKeeper|ZooKeeper]]"
 ---
 
 # 概述

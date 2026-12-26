@@ -2,6 +2,9 @@
 title: BaseXX 编码
 created: 2026-04-02T21:01
 weight: 50
+categories: []
+subjects:
+  - "[[docs/8.通用技术/编码与解码/编码与解码|编码与解码]]"
 ---
 
 # 概述

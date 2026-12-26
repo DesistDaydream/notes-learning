@@ -1,5 +1,9 @@
 ---
 title: Flame Graphs(火焰图)
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/性能优化/Flame Graphs(火焰图)|Flame Graphs(火焰图)]]"
 ---
 
 # 概述

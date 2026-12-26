@@ -1,6 +1,9 @@
 ---
 title: Free Software Foundation
 weight: 20
+categories: []
+subjects:
+  - "[[docs/Standard/Foundation/Free Software Foundation|Free Software Foundation]]"
 ---
 
 # 概述

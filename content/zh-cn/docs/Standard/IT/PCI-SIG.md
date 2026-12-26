@@ -1,6 +1,9 @@
 ---
 title: PCI-SIG
 weight: 20
+categories: []
+subjects:
+  - "[[docs/Standard/IT/PCI-SIG|PCI-SIG]]"
 ---
 
 # 概述

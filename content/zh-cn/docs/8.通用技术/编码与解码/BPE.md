@@ -2,6 +2,9 @@
 title: "BPE"
 created: "2026-04-13T15:14"
 weight: 100
+categories: []
+subjects:
+  - "[[docs/8.通用技术/编码与解码/编码与解码|编码与解码]]"
 ---
 
 # 概述

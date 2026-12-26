@@ -1,0 +1,43 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.basename != "_index"
+    - file.inFolder("docs")
+properties:
+  file.name:
+    displayName: 条目
+  note.subjects:
+    displayName: 主题
+  note.categories:
+    displayName: 范畴
+views:
+  - type: table
+    name: 全部条目
+    order:
+      - file.name
+      - categories
+      - subjects
+    sort:
+      - property: categories
+        direction: ASC
+      - property: subjects
+        direction: ASC
+  - type: table
+    name: 链接到这里
+    filters:
+      or:
+        - this.file.ext == "base"
+        - file.hasLink(this.file)
+    order:
+      - file.name
+      - subjects
+  - type: table
+    name: 专门讨论
+    filters:
+      or:
+        - this.file.ext == "base"
+        - list(subjects).contains(this)
+    order:
+      - file.name
+      - subjects
+      - categories

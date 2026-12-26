@@ -2,6 +2,10 @@
 title: ecs 中毒的一次处理过程
 weight: 20
 source: https://zhangguanzhang.github.io/2022/04/21/ecs-xmrig/
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Linux 管理/Linux 管理|Linux 管理]]"
 ---
 
 # 概述

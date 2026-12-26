@@ -1,5 +1,9 @@
 ---
 title: Vmware虚拟机三种网络模式详解
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Virtualization implementation/Vmware/Vmware|Vmware]]"
 ---
 
 # 概述

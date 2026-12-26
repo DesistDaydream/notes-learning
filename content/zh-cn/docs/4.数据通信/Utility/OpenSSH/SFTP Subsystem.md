@@ -1,6 +1,10 @@
 ---
 title: SFTP Subsystem
 weight: 20
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Utility/OpenSSH/OpenSSH|OpenSSH]]"
 ---
 
 # 概述

@@ -1,6 +1,10 @@
 ---
 title: OSI 模型
 weight: 20
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/数据通信/OSI 模型|OSI 模型]]"
 ---
 
 # 概述

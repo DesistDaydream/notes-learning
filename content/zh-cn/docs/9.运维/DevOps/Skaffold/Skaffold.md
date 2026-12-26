@@ -1,5 +1,9 @@
 ---
 title: Skaffold
+categories:
+  - "[[Categories/运维|运维]]"
+subjects:
+  - "[[docs/9.运维/DevOps/Skaffold/Skaffold|Skaffold]]"
 ---
 
 # 概述

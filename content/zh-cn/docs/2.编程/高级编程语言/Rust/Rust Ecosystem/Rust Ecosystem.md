@@ -2,6 +2,10 @@
 title: Rust Ecosystem
 created: 2026-08-07T13:00
 weight: 1
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/Rust/Rust|Rust]]"
 ---
 
 # 概述

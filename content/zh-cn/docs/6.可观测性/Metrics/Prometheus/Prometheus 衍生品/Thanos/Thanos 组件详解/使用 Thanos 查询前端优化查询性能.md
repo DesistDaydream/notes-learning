@@ -1,5 +1,9 @@
 ---
 title: 使用 Thanos 查询前端优化查询性能
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Metrics/Prometheus/Prometheus 衍生品/Thanos/Thanos|Thanos]]"
 ---
 
 Thanos 中的 Query 组件可以提供一个统一的查询入口，但是当查询的数据规模较大的时候，对 querier 组件也会有很大的压力，为此 Thanos 也提供了一个 `Query Frontend` 的组件来提升性能。Thanos Query Frontend 是 Thanos Query 的前端，它的目标是将大型查询拆分为多个较小的查询，并缓存查询结果来提升性能。

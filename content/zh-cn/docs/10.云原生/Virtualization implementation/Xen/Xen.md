@@ -1,5 +1,9 @@
 ---
 title: Xen
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Virtualization implementation/Xen/Xen|Xen]]"
 ---
 
 在 Xen 使用的方法中，没有指令翻译。这是通过两种方法之一实现的。第一，使用一个能理解和翻译虚拟操作系统发出的未修改指令的 CPU（此方法称作完全虚拟化或 full virtualization）。另一种，修改操作系统，从而使它发出的指令最优化，便于在虚拟化环境中执行（此方法称作准虚拟化或 paravirtualization）。

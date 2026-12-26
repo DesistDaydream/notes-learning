@@ -2,7 +2,12 @@
 title: Agent
 created: 2026-03-14T18:30
 weight: 1
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/Agent/Agent|Agent]]"
 ---
+
 **前言**
 
 问题：当 LLM 想要调用工具时，有两种设计方式

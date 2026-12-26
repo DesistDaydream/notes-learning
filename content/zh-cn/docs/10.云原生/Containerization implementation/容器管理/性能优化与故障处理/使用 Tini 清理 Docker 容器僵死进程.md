@@ -1,5 +1,9 @@
 ---
 title: 使用 Tini 清理 Docker 容器僵死进程
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Containerization implementation/Docker/Docker|Docker]]"
 ---
 
 [使用 Tini 清理 Docker 容器僵死进程](https://mp.weixin.qq.com/s/Ktd56YQsU8pP6kUs3_uU4Q)

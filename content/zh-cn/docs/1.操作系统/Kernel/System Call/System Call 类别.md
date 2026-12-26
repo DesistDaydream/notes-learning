@@ -1,5 +1,9 @@
 ---
 title: System Call 类别
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Kernel/System Call/System Call|System Call]]"
 ---
 
 # 系统调用的类别

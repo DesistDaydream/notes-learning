@@ -1,6 +1,10 @@
 ---
 title: GDB
 weight: 41
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/Programming tools/GDB|GDB]]"
 ---
 
 # 概述

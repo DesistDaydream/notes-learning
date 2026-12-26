@@ -1,5 +1,9 @@
 ---
 title: Rsyslog
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Logs/Rsyslog/Rsyslog|Rsyslog]]"
 ---
 
 # 概述

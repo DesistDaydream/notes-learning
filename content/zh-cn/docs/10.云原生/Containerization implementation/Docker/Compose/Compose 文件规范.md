@@ -1,6 +1,10 @@
 ---
 title: Compose 文件规范
 weight: 2
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Containerization implementation/Docker/Compose/Compose|Compose]]"
 ---
 
 # 概述

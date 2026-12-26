@@ -1,6 +1,10 @@
 ---
 title: Deep learning
 weight: 2
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/Machine learning/Machine learning|Machine learning]]"
 ---
 
 # 概述

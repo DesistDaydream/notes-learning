@@ -1,6 +1,10 @@
 ---
 title: "GitHub 搜索"
 weight: 20
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/Programming tools/SCM/GitHub/GitHub|GitHub]]"
 ---
 
 # 概述

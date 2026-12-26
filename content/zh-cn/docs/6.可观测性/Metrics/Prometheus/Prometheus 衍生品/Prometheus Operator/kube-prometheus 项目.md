@@ -1,5 +1,9 @@
 ---
 title: kube-prometheus 项目
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Metrics/Prometheus/Prometheus 衍生品/Prometheus Operator/kube-prometheus 项目|kube-prometheus 项目]]"
 ---
 
 # 概述

@@ -1,5 +1,9 @@
 ---
 title: CPU与GPU到底有什么区别？
+categories: []
+subjects:
+  - "[[docs/0.计算机/CPU/CPU|CPU]]"
+  - "[[docs/0.计算机/GPU/GPU|GPU]]"
 ---
 
 原文链接：[公众号-码农的荒岛求生，CPU 与 GPU 到底有什么区别？](https://mp.weixin.qq.com/s/Vokg9qdQaWt3pPtWeHPkew)

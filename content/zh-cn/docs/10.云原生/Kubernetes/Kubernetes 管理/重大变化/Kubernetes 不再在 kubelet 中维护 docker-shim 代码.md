@@ -1,5 +1,9 @@
 ---
 title: Kubernetes不再在kubelet中维护docker-shim代码
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes|Kubernetes]]"
 ---
 
 大事件：Kubernetes 不再在 kubelet 中维护 docker-shim 代码

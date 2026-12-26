@@ -1,6 +1,10 @@
 ---
 title: "ChatGPT"
 weight: 20
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/AI Projects/ChatGPT|ChatGPT]]"
 ---
 
 # 概述

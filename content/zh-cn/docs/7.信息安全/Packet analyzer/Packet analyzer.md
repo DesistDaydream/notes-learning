@@ -1,6 +1,10 @@
 ---
 title: Packet analyzer
 weight: 1
+categories:
+  - "[[Categories/信息安全|信息安全]]"
+subjects:
+  - "[[docs/7.信息安全/Packet analyzer/Packet analyzer|Packet analyzer]]"
 ---
 
 # 概述

@@ -1,5 +1,9 @@
 ---
 title: Nginx 优化
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Nginx/Nginx|Nginx]]"
 ---
 
 1. 性能优化的相关配置

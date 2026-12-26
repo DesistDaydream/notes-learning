@@ -1,5 +1,9 @@
 ---
 title: 初识 Operator
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 扩展/Operator 模式|Operator 模式]]"
 ---
 
 Kubebuilder 代码示例详见 [GitHub 上我的 kubernetesAPI 仓库](https://github.com/DesistDaydream/kubernetesAPI/tree/master/operator)

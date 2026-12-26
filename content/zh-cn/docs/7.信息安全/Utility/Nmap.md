@@ -3,6 +3,10 @@ title: Nmap
 weight: 20
 tags:
   - Network_analyzer
+categories:
+  - "[[Categories/信息安全|信息安全]]"
+subjects:
+  - "[[docs/7.信息安全/Utility/Nmap|Nmap]]"
 ---
 
 # 概述

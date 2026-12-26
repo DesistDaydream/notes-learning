@@ -1,6 +1,10 @@
 ---
 title: lshw
 weight: 20
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Linux 管理/Linux 硬件管理工具/lshw|lshw]]"
 ---
 
 # 概述

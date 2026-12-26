@@ -1,6 +1,10 @@
 ---
 title: PPTP
 weight: 10
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Protocol/Tunneling Protocol/Tunneling Protocol|Tunneling Protocol]]"
 ---
 
 # 概述

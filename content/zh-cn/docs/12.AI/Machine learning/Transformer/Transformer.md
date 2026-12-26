@@ -2,6 +2,10 @@
 title: Transformer
 weight: 1
 created: 2026-04-08T15:03
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/Machine learning/Transformer/Transformer|Transformer]]"
 ---
 
 # 概述

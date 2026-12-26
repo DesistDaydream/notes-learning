@@ -1,6 +1,9 @@
 ---
 title: Android
 weight: 2
+categories: []
+subjects:
+  - "[[docs/Mobile device/Android|Android]]"
 ---
 
 # 概述

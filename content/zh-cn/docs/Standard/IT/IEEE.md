@@ -1,6 +1,9 @@
 ---
 title: IEEE
 weight: 20
+categories: []
+subjects:
+  - "[[docs/Standard/IT/IEEE|IEEE]]"
 ---
 
 # 概述

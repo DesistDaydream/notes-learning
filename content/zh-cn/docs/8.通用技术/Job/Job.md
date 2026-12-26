@@ -1,6 +1,9 @@
 ---
 title: Job
 weight: 1
+categories: []
+subjects:
+  - "[[docs/8.通用技术/Job/Job|Job]]"
 ---
 
 # 概述

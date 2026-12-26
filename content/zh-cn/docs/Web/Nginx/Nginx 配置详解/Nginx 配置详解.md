@@ -1,6 +1,10 @@
 ---
 title: "Nginx 配置详解"
 weight: 1
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Nginx/Nginx|Nginx]]"
 ---
 
 # 概述

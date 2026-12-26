@@ -1,6 +1,9 @@
 ---
 title: FFmpeg
 weight: 2
+categories: []
+subjects:
+  - "[[docs/11.多媒体/多媒体处理工具/FFmpeg|FFmpeg]]"
 ---
 # 概述
 

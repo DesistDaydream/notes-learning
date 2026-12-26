@@ -1,6 +1,10 @@
 ---
 title: Tree Data Structure(树型数据结构)
 weight: 100
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/计算机科学/Data type/Data structure/Data structure|Data structure]]"
 ---
 
 # 概述

@@ -2,6 +2,10 @@
 title: OpenClaw
 created: 2026-03-25T21:24
 weight: 100
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/AI Projects/OpenClaw|OpenClaw]]"
 ---
 
 > [!Tip]

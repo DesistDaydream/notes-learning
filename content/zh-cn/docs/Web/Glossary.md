@@ -1,6 +1,10 @@
 ---
 title: Glossary
 weight: 200
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Web|Web]]"
 ---
 
 # 概述

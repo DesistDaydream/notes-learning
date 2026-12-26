@@ -1,5 +1,9 @@
 ---
 title: Samba 部署
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/存储/存储的基础设施架构/网络附加存储/Server Message Block/Samba|Samba]]"
 ---
 
 # [Linux 下部署 Samba 服务环境的操作记录](https://www.cnblogs.com/kevingrace/p/8550810.html)

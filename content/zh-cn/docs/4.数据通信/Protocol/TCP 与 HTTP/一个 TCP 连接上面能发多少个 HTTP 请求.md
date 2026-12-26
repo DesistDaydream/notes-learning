@@ -1,5 +1,10 @@
 ---
 title: 一个 TCP 连接上面能发多少个 HTTP 请求
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Protocol/TCP_IP/TCP/TCP|TCP]]"
+  - "[[docs/4.数据通信/Protocol/HTTP/HTTP|HTTP]]"
 ---
 
 [你猜一个 TCP 连接上面能发多少个 HTTP 请求 - 知乎](https://zhuanlan.zhihu.com/p/61423830)

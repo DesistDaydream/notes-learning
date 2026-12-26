@@ -1,5 +1,9 @@
 ---
 title: RSA 密钥生成的步骤
+categories:
+  - "[[Categories/信息安全|信息安全]]"
+subjects:
+  - "[[docs/7.信息安全/Cryptography/公开密钥加密/RSA/RSA|RSA]]"
 ---
 
 参考：[阮一峰](https://www.ruanyifeng.com/blog/2013/07/rsa_algorithm_part_two.html)

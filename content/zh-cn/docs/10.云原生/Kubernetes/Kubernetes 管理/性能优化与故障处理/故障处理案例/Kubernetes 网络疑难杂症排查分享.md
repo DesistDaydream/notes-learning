@@ -1,5 +1,9 @@
 ---
 title: Kubernetes 网络疑难杂症排查分享
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes|Kubernetes]]"
 ---
 
 原文链接：<https://zhuanlan.zhihu.com/p/77808615>

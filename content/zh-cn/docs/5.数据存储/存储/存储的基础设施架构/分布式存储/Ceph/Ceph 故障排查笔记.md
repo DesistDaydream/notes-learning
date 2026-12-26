@@ -1,5 +1,9 @@
 ---
 title: Ceph 故障排查笔记
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/存储/存储的基础设施架构/分布式存储/Ceph/Ceph|Ceph]]"
 ---
 
 参考：[公众号,云原声实验室-Ceph 故障排查笔记 | 万字经验总结](https://mp.weixin.qq.com/s/k5-gkm78KXmty7F2qerZ6g)

@@ -1,5 +1,9 @@
 ---
 title: kubernetes 二进制方式安装说明
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes|Kubernetes]]"
 ---
 
 首先需要明确几个概念，kubelet负责本节点容器的生命周期管理，那么在master节点上，如果只通过二进制文件运行 apiserver、controller-manager、scheduler，则无需部署 kubelet

@@ -1,6 +1,10 @@
 ---
 title: Scheduler(调度器)
 weight: 20
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Scheduling/Scheduling|Scheduling]]"
 ---
 
 # 概述

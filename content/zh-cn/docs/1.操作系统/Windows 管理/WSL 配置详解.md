@@ -1,6 +1,10 @@
 ---
 title: WSL 配置详解
 weight: 102
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Windows 管理/WSL|WSL]]"
 ---
 
 # 概述

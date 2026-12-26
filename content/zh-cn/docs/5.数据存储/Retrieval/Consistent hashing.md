@@ -1,6 +1,10 @@
 ---
 title: 一致性哈希算法 consistent hashing
 weight: 20
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/Retrieval/Consistent hashing|Consistent hashing]]"
 ---
 
 # 概述

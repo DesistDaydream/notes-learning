@@ -1,6 +1,10 @@
 ---
 title: stream 模块指令
 weight: 5
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Nginx/Nginx|Nginx]]"
 ---
 
 # 概述

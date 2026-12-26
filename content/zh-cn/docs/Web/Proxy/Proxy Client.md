@@ -2,6 +2,10 @@
 title: "Proxy Client"
 created: "2026-04-11T12:20"
 weight: 100
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Proxy/Proxy|Proxy]]"
 ---
 > [!question]
 > 很多协议，比如 [Tunneling Protocol](/docs/4.数据通信/Protocol/Tunneling%20Protocol/Tunneling%20Protocol.md)(e.g. Shadowsocks, VMess, Trojan, etc.), etc. 可能只有自己的 Server 与 Client 程序，如果我们想要在一台设备上，通过多种协议协议链接多个目标，当某个目标不可用时，可以自动切换，怎么办呢？

@@ -1,5 +1,9 @@
 ---
 title: PV 与 PVC 的状态变化示例
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 存储/Persistent Volume(持久卷)/Persistent Volume(持久卷)|Persistent Volume(持久卷)]]"
 ---
 
 我们对 PV 和 PVC 的几种状态应该不算陌生，但是在使用过程中可能也会产生一些疑问，比如为什么 PV 变成 Failed 状态了，新创建的 PVC 如何能够绑定之前的 PV，我可以恢复之前的 PV 吗？这里我们就来对 PV 和 PVC 中的几种状态变化再次进行说明。

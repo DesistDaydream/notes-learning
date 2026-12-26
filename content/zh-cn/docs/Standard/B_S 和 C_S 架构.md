@@ -4,6 +4,9 @@ weight: 20
 tags:
   - C/S架构
   - B/S架构
+categories: []
+subjects:
+  - "[[docs/Standard/B_S 和 C_S 架构|B_S 和 C_S 架构]]"
 ---
 
 # 概述

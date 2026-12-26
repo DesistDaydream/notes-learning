@@ -3,6 +3,10 @@ title: DevTools
 weight: 20
 tags:
   - cdp
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Browser/Chrome|Chrome]]"
 ---
 
 # 概述

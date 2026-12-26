@@ -1,6 +1,9 @@
 ---
 title: Mobile device
 weight: 1
+categories: []
+subjects:
+  - "[[docs/Mobile device/Mobile device|Mobile device]]"
 ---
 
 # 概述

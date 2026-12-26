@@ -1,5 +1,9 @@
 ---
 title: 记一次 K8S 内部服务调用域名解析超时排坑经历
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes|Kubernetes]]"
 ---
 
 原文连接：<https://juejin.im/post/6844904178582552590>

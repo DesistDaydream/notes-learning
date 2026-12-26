@@ -1,6 +1,9 @@
 ---
 title: Android MGMT
 weight: 20
+categories: []
+subjects:
+  - "[[docs/Mobile device/Android|Android]]"
 ---
 
 # 概述

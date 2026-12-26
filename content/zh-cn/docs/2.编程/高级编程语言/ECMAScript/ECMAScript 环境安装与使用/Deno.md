@@ -1,6 +1,10 @@
 ---
 title: Deno
 weight: 20
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/ECMAScript/ECMAScript 环境安装与使用/Deno|Deno]]"
 ---
 
 # 概述

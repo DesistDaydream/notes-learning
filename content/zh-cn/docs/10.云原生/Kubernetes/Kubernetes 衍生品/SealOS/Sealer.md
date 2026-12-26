@@ -1,5 +1,9 @@
 ---
 title: Sealer
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 衍生品/SealOS/Sealer|Sealer]]"
 ---
 
 # 概述

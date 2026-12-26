@@ -1,6 +1,10 @@
 ---
 title: Library
 weight: 23
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/Programming technology/Library|Library]]"
 ---
 
 # 概述

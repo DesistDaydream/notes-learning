@@ -1,6 +1,10 @@
 ---
 title: LogRotate(日志轮替)
 weight: 3
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Logs/LogRotate(日志轮替)|LogRotate(日志轮替)]]"
 ---
 
 # 概述

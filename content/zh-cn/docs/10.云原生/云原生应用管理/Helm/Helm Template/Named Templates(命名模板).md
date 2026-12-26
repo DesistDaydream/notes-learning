@@ -1,6 +1,10 @@
 ---
 title: "Named Templates(命名模板)"
 weight: 20
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/云原生应用管理/Helm/Helm|Helm]]"
 ---
 
 # 概述

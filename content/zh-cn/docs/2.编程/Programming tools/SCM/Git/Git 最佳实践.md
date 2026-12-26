@@ -1,6 +1,10 @@
 ---
 title: Git 最佳实践
 weight: 20
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/Programming tools/SCM/Git/Git|Git]]"
 ---
 
 # 概述

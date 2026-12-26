@@ -1,5 +1,9 @@
 ---
 title: Go 常见问题
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/Go/Go|Go]]"
 ---
 
 # goroutines 与 os.Chdir

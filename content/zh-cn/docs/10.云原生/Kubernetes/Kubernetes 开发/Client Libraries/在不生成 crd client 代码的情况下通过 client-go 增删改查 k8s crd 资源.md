@@ -1,5 +1,9 @@
 ---
 title: 在不生成 crd client 代码的情况下通过 client-go 增删改查 k8s crd 资源
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 开发/Client Libraries/Go Client|Go Client]]"
 ---
 
 原文链接：<https://mozillazg.com/2020/07/k8s-kubernetes-client-go-list-get-create-update-patch-delete-crd-resource-without-generate-client-code-update-or-create-via-yaml.html>

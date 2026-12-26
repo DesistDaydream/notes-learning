@@ -1,6 +1,10 @@
 ---
 title: 证书 与 PKI
 weight: 20
+categories:
+  - "[[Categories/信息安全|信息安全]]"
+subjects:
+  - "[[docs/7.信息安全/Cryptography/公开密钥加密/公开密钥加密|公开密钥加密]]"
 ---
 
 # 概述

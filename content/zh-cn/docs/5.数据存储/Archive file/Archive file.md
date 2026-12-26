@@ -1,6 +1,10 @@
 ---
 title: Archive file
 weight: 1
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/Archive file/Archive file|Archive file]]"
 ---
 
 # 概述

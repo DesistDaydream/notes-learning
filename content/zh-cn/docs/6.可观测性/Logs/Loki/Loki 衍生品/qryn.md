@@ -1,5 +1,9 @@
 ---
 title: qryn
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Logs/Loki/Loki 衍生品/qryn|qryn]]"
 ---
 
 # 概述

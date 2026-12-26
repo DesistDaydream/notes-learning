@@ -1,5 +1,9 @@
 ---
 title: Kubernetes排障图谱
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes|Kubernetes]]"
 ---
 
 自从用上这张图解指南后， Kubernetes 故障排除不再难！

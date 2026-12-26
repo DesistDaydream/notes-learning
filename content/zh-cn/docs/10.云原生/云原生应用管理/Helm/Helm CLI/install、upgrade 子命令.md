@@ -1,5 +1,9 @@
 ---
 title: install、upgrade 子命令
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/云原生应用管理/Helm/Helm|Helm]]"
 ---
 
 # Syntax(语法)

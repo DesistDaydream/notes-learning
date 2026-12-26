@@ -1,5 +1,8 @@
 ---
 title: Xshell 脚本
+categories: []
+subjects:
+  - "[[docs/Utils/Terminal(终端)/X Manager/Xmanager power suit7|Xmanager power suit7]]"
 ---
 
 # 概述

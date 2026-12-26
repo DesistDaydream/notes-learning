@@ -1,6 +1,10 @@
 ---
 title: "通过 veth 设备查找对应的虚拟机"
 weight: 3
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Virtualization implementation/虚拟化管理/Libvirt/Libvirt|Libvirt]]"
 ---
 
 # 概述

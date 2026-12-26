@@ -1,5 +1,9 @@
 ---
 title: client-go连接K8s集群进行pod的增删改查
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 开发/Client Libraries/Go Client|Go Client]]"
 ---
 
 # 背景

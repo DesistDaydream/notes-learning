@@ -1,5 +1,9 @@
 ---
 title: 如何实现rsync多并发同步？
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/数据管理工具/Rsync|Rsync]]"
 ---
 
 原文: https://mp.weixin.qq.com/s/py_AxuJ60YhKx329j7B_KA

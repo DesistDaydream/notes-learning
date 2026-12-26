@@ -1,6 +1,10 @@
 ---
 title: "Glossary"
 weight: 1
+categories:
+  - "[[Categories/信息安全|信息安全]]"
+subjects:
+  - "[[docs/7.信息安全/信息安全|信息安全]]"
 ---
 
 # 概述

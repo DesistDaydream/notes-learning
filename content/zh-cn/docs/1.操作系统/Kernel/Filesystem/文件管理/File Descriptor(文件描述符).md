@@ -1,6 +1,10 @@
 ---
 title: File Descriptor(文件描述符)
 weight: 4
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Kernel/Filesystem/文件管理/文件管理|文件管理]]"
 ---
 
 # 概述

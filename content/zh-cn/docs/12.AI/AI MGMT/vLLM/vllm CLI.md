@@ -2,6 +2,10 @@
 title: vllm CLI
 created: 2026-05-08T22:25
 weight: 11
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/AI MGMT/vLLM/vLLM|vLLM]]"
 ---
 
 # 概述

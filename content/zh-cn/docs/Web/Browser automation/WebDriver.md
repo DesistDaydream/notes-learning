@@ -1,6 +1,10 @@
 ---
 title: WebDriver
 weight: 2
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Browser automation/WebDriver|WebDriver]]"
 ---
 
 # 概述

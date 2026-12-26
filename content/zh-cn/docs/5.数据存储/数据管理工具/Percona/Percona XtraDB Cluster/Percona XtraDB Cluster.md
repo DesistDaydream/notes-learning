@@ -1,6 +1,10 @@
 ---
 title: "Percona XtraDB Cluster"
 weight: 1
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/数据管理工具/Percona/Percona|Percona]]"
 ---
 
 # 概述

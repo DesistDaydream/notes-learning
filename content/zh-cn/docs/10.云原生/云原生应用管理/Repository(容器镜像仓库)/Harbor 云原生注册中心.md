@@ -1,5 +1,9 @@
 ---
 title: Harbor 云原生注册中心
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/云原生应用管理/Repository(容器镜像仓库)/Harbor 云原生注册中心|Harbor 云原生注册中心]]"
 ---
 
 # 概述

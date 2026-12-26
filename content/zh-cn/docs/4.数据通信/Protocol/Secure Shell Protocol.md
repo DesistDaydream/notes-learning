@@ -1,6 +1,10 @@
 ---
 title: Secure Shell Protocol
 weight: 20
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Protocol/Secure Shell Protocol|Secure Shell Protocol]]"
 ---
 
 # 概述

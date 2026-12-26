@@ -2,6 +2,9 @@
 title: Windowing system
 created: 2026-10-17T14:30
 weight: 2
+categories: []
+subjects:
+  - "[[docs/11.多媒体/图形处理/Windowing system|Windowing system]]"
 ---
 
 # 概述

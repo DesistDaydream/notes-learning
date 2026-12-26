@@ -1,5 +1,9 @@
 ---
 title: docker-shim 何去何从
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Containerization implementation/Docker/Docker|Docker]]"
 ---
 
 # 概述

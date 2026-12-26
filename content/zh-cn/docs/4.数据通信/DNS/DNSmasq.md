@@ -1,6 +1,10 @@
 ---
 title: DNSmasq
 weight: 10
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/DNS/DNSmasq|DNSmasq]]"
 ---
 
 # 概述

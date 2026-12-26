@@ -1,6 +1,10 @@
 ---
 title: Tailscale
 weight: 1
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Utility/Tailscale/Tailscale|Tailscale]]"
 ---
 
 WireGuard 相比于传统 VPN 的核心优势是没有 VPN 网关，所有节点之间都可以 P2P(点对点) 连接，也就是 full mesh(全互联模式)，效率更高，速度更快，成本更低。

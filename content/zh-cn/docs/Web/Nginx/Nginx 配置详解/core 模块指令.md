@@ -1,6 +1,10 @@
 ---
 title: core 模块指令
 weight: 2
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Nginx/Nginx|Nginx]]"
 ---
 
 # 概述

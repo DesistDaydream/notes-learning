@@ -1,5 +1,9 @@
 ---
 title: 分享Linux内存占用几个案例
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Kernel/Memory/Memory|Memory]]"
 ---
 
 ## **案例一**

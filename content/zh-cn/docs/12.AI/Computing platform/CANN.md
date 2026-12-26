@@ -2,6 +2,10 @@
 title: "CANN"
 created: "2026-04-29T11:37"
 weight: 100
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/Computing platform/CANN|CANN]]"
 ---
 
 # 概述

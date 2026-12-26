@@ -1,6 +1,10 @@
 ---
 title: Thanos 组件详解
 weight: 1
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Metrics/Prometheus/Prometheus 衍生品/Thanos/Thanos|Thanos]]"
 ---
 
 # 概述

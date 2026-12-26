@@ -1,6 +1,11 @@
 ---
 title: WPS
 weight: 20
+categories:
+  - "[[Categories/学习|学习]]"
+  - "[[docs/学习/PKM/PKM|PKM]]"
+subjects:
+  - "[[docs/学习/PKM/WPS|WPS]]"
 ---
 
 # 概述

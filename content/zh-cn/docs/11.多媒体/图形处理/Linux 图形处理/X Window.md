@@ -1,6 +1,9 @@
 ---
 title: X Window
 weight: 11
+categories: []
+subjects:
+  - "[[docs/11.多媒体/图形处理/Windowing system|Windowing system]]"
 ---
 
 # 概述

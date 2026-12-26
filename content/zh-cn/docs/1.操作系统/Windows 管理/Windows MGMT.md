@@ -1,6 +1,10 @@
 ---
 title: Windows MGMT
 weight: 1
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Windows 管理/Windows MGMT|Windows MGMT]]"
 ---
 
 # 概述

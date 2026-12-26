@@ -1,5 +1,9 @@
 ---
 title: kubectl port-forward 工作原理
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes|Kubernetes]]"
 ---
 
 原文链接：[公众号-CNCF，源码解析 kubectl port-forward 工作原理](https://mp.weixin.qq.com/s/cFxs8cseuXfO7llM4KAoVg)

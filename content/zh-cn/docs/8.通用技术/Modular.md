@@ -1,6 +1,9 @@
 ---
 title: Modular
 weight: 100
+categories: []
+subjects:
+  - "[[docs/8.通用技术/Modular|Modular]]"
 ---
 
 # 概述

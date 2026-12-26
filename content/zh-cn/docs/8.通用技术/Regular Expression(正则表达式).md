@@ -1,6 +1,9 @@
 ---
 title: Regular Expression(正则表达式)
 weight: 20
+categories: []
+subjects:
+  - "[[docs/8.通用技术/Regular Expression(正则表达式)|Regular Expression(正则表达式)]]"
 ---
 
 # 概述

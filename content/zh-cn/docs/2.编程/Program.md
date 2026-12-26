@@ -4,6 +4,10 @@ weight: 2
 tags:
   - app
   - software
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/Program|Program]]"
 ---
 
 # 概述

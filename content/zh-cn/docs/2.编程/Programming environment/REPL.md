@@ -1,6 +1,10 @@
 ---
 title: REPL
 weight: 2
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/Programming environment/Programming environment|Programming environment]]"
 ---
 
 # 概述

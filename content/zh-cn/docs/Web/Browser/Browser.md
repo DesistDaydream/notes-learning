@@ -1,6 +1,10 @@
 ---
 title: Browser
 weight: 1
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Browser/Browser|Browser]]"
 ---
 
 # 概述

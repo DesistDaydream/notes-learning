@@ -1,6 +1,10 @@
 ---
 title: HTTP(新监控标准)
 weight: 20
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/4.数据通信/Protocol/HTTP/HTTP|HTTP]]"
 ---
 
 # 概述

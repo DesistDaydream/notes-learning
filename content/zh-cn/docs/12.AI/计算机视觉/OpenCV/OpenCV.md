@@ -1,6 +1,10 @@
 ---
 title: OpenCV
 weight: 1
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/计算机视觉/OpenCV/OpenCV|OpenCV]]"
 ---
 
 # 概述

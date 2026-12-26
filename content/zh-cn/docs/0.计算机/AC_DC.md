@@ -2,6 +2,10 @@
 title: AC/DC
 created: 2026-08-24T16:28
 weight: 100
+categories:
+  - "[[Categories/计算机|计算机]]"
+subjects:
+  - "[[docs/0.计算机/AC_DC|AC_DC]]"
 ---
 
 # 概述

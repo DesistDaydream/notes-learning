@@ -1,6 +1,9 @@
 ---
 title: Linux Foundation
 weight: 20
+categories: []
+subjects:
+  - "[[docs/Standard/Foundation/Linux Foundation|Linux Foundation]]"
 ---
 
 # 概述

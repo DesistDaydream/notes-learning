@@ -1,6 +1,10 @@
 ---
 title: Chromium
 weight: 2
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Browser/Chromium|Chromium]]"
 ---
 
 # 概述

@@ -1,6 +1,10 @@
 ---
 title: Nginx 源码解析
 weight: 20
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Nginx/Nginx|Nginx]]"
 ---
 
 # 概述

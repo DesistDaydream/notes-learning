@@ -1,6 +1,10 @@
 ---
 title: kube-controller-manager 实现控制器的程序
 weight: 2
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes|Kubernetes]]"
 ---
 
 # 概述

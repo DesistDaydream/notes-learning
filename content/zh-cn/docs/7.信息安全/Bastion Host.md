@@ -1,6 +1,10 @@
 ---
 title: Bastion Host
 weight: 20
+categories:
+  - "[[Categories/信息安全|信息安全]]"
+subjects:
+  - "[[docs/7.信息安全/Bastion Host|Bastion Host]]"
 ---
 
 # 概述

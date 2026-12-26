@@ -1,6 +1,10 @@
 ---
 title: gitlab-ci.yml
 weight: 2
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/Programming tools/SCM/GitLab/GitLab CI/GitLab CI|GitLab CI]]"
 ---
 
 # 概述

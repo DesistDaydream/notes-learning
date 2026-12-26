@@ -1,6 +1,10 @@
 ---
 title: Linux 上抽象网络设备的原理及使用
 weight: 20
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Virtualization/Network Virtualization/Network Virtualization|Network Virtualization]]"
 ---
 
 

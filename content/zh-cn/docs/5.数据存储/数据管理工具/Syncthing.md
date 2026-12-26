@@ -2,6 +2,10 @@
 title: Syncthing
 created: 2026-08-31T11:31
 weight: 100
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/数据管理工具/Syncthing|Syncthing]]"
 ---
 
 # 概述

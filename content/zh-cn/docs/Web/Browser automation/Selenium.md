@@ -1,6 +1,10 @@
 ---
 title: Selenium
 weight: 20
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Browser automation/Selenium|Selenium]]"
 ---
 
 # 概述

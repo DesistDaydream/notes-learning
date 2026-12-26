@@ -1,6 +1,9 @@
 ---
 title: Linux 图形处理
 weight: 1
+categories: []
+subjects:
+  - "[[docs/11.多媒体/图形处理/Linux 图形处理/Linux 图形处理|Linux 图形处理]]"
 ---
 
 # 概述

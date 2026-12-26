@@ -1,6 +1,10 @@
 ---
 title: Hash
 weight: 20
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/Retrieval/Hashing|Hashing]]"
 ---
 
 # 概述

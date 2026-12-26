@@ -2,6 +2,10 @@
 title: Vector Configuration
 weight: 20
 date: 2025-01-05T15:55:00
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/DataPipeline/Vector/Vector|Vector]]"
 ---
 
 引言 官方文档的简单食用方式

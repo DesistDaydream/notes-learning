@@ -1,5 +1,8 @@
 ---
 title: VNC
+categories: []
+subjects:
+  - "[[docs/11.多媒体/图形处理/Linux 图形处理/VNC|VNC]]"
 ---
 
 # 概述

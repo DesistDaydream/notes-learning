@@ -1,6 +1,10 @@
 ---
 title: LogQL 常见查询语句
 weight: 20
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Logs/Loki/LogQL/LogQL|LogQL]]"
 ---
 
 # 概述

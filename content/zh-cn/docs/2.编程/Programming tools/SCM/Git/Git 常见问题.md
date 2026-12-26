@@ -1,5 +1,9 @@
 ---
 title: Git常见问题
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/Programming tools/SCM/Git/Git|Git]]"
 ---
 
 # warning LF will be replaced by CRLF

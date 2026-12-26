@@ -1,6 +1,9 @@
 ---
 title: "W3C"
 weight: 20
+categories: []
+subjects:
+  - "[[docs/Standard/Internet/W3C|W3C]]"
 ---
 
 # 概述

@@ -1,5 +1,9 @@
 ---
 title: Chrony
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Time and Language/Chrony|Chrony]]"
 ---
 
 # 概述

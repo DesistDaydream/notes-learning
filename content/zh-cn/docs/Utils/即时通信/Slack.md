@@ -1,6 +1,9 @@
 ---
 title: "Slack"
 weight: 20
+categories: []
+subjects:
+  - "[[docs/Utils/即时通信/Slack|Slack]]"
 ---
 
 # 概述

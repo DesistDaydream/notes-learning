@@ -1,5 +1,9 @@
 ---
 title: 系统 UDP 丢包问题分析思路
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Linux 管理/Linux 管理|Linux 管理]]"
 ---
 
 最近工作中遇到某个服务器应用程序 UDP 丢包，在排查过程中查阅了很多资料，总结出来这篇文章，供更多人参考。

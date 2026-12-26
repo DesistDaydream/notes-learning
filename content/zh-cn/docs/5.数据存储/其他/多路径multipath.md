@@ -1,5 +1,9 @@
 ---
 title: 多路径multipath
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/其他/多路径multipath|多路径multipath]]"
 ---
 
 所需安装的组件：

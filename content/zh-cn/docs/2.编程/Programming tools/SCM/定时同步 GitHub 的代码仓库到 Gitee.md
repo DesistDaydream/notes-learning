@@ -1,6 +1,10 @@
 ---
 title: 定时同步 GitHub 的代码仓库到 Gitee
 weight: 20
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/Programming tools/SCM/GitHub/GitHub Actions/GitHub Actions|GitHub Actions]]"
 ---
 
 

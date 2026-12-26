@@ -1,6 +1,10 @@
 ---
 title: iptables CLI
 weight: 2
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Kernel/Network/Linux 网络流量控制/Netfilter/Iptables/Iptables|Iptables]]"
 ---
 
 # 概述

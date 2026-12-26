@@ -1,5 +1,9 @@
 ---
 title: DOM
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/WebAPIs/DOM|DOM]]"
 ---
 
 # 概述

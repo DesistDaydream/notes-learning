@@ -1,5 +1,9 @@
 ---
 title: Etcd 配置详解
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/数据库/键值数据/Etcd/Etcd|Etcd]]"
 ---
 
 # 概述

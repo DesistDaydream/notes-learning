@@ -3,6 +3,10 @@ title: TLB
 weight: 20
 tags:
   - CPU
+categories:
+  - "[[Categories/计算机|计算机]]"
+subjects:
+  - "[[docs/0.计算机/Memory/MMU|MMU]]"
 ---
 
 # 概述

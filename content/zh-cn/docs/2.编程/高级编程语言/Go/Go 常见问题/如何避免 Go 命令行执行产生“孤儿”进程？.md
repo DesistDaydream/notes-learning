@@ -1,5 +1,9 @@
 ---
 title: 如何避免 Go 命令行执行产生“孤儿”进程？
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/Go/Go|Go]]"
 ---
 
 原文链接：[如何避免 Go 命令行执行产生 “孤儿” 进程？](https://mp.weixin.qq.com/s/MJKlUBF9_vpGt2z9r7WjsA)

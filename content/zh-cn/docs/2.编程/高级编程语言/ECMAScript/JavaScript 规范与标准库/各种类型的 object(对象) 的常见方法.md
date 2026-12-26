@@ -1,5 +1,9 @@
 ---
 title: 各种类型的 object(对象) 的常见方法
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/ECMAScript/ECMAScript|ECMAScript]]"
 ---
 
 # 概述

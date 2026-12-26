@@ -1,6 +1,10 @@
 ---
 title: BIND
 weight: 11
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/DNS/BIND/BIND|BIND]]"
 ---
 
 # 概述

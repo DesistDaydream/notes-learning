@@ -1,6 +1,10 @@
 ---
 title: 其他属于 NGX_CORE_MODULE 类型的模块
 weight: 6
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Nginx/Nginx|Nginx]]"
 ---
 
 # NGX_CONF_MODULE

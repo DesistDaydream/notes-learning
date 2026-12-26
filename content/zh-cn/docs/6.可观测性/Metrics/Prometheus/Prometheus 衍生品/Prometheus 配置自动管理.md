@@ -2,6 +2,10 @@
 title: Prometheus 配置自动管理
 created: 2026-07-01T17:57
 weight: 100
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Metrics/Prometheus/Prometheus|Prometheus]]"
 ---
 
 # 概述

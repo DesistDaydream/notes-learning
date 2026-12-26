@@ -1,6 +1,10 @@
 ---
 title: PromQL Operators(运算符)
 weight: 2
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Metrics/Prometheus/PromQL/PromQL|PromQL]]"
 ---
 
 # 概述

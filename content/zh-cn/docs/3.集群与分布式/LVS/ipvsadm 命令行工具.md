@@ -1,6 +1,10 @@
 ---
 title: ipvsadm 命令行工具
 weight: 4
+categories:
+  - "[[Categories/集群与分布式|集群与分布式]]"
+subjects:
+  - "[[docs/3.集群与分布式/LVS/LVS|LVS]]"
 ---
 
 # 概述

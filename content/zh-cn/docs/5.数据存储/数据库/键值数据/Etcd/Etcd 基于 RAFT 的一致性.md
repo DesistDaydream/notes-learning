@@ -1,5 +1,9 @@
 ---
 title: Etcd 基于 RAFT 的一致性
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/数据库/键值数据/Etcd/Etcd|Etcd]]"
 ---
 
 # Etcd 基于 RAFT 的一致性

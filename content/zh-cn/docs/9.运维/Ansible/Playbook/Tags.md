@@ -2,6 +2,10 @@
 title: Tags
 weight: 20
 date: 2025-01-06T22:09:00
+categories:
+  - "[[Categories/运维|运维]]"
+subjects:
+  - "[[docs/9.运维/Ansible/Ansible|Ansible]]"
 ---
 
 # 概述

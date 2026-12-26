@@ -1,6 +1,9 @@
 ---
 title: Foundation
 weight: 1
+categories: []
+subjects:
+  - "[[docs/Standard/Foundation/Foundation|Foundation]]"
 ---
 
 # 概述

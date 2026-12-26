@@ -1,6 +1,10 @@
 ---
 title: Linux DNS 管理
 weight: 3
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Kernel/Network/Linux DNS 管理/Linux DNS 管理|Linux DNS 管理]]"
 ---
 
 # 概述

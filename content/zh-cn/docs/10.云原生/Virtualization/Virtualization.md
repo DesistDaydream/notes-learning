@@ -3,6 +3,10 @@ title: Virtualization
 weight: 1
 tags:
   - virtualization
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Virtualization/Virtualization|Virtualization]]"
 ---
 
 # 概述

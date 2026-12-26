@@ -1,5 +1,10 @@
 ---
 title: TCP 与 HTTP
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Protocol/TCP_IP/TCP/TCP|TCP]]"
+  - "[[docs/4.数据通信/Protocol/HTTP/HTTP|HTTP]]"
 ---
 
 # TCP 与 HTTP 的 Keep-Alive

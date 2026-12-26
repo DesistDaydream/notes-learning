@@ -1,5 +1,9 @@
 ---
 title: Loki 源码分析之日志写入
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Logs/Loki/Loki|Loki]]"
 ---
 
 原文链接：<https://mp.weixin.qq.com/s/9BKZvNANqGJwziygytJ1ag>

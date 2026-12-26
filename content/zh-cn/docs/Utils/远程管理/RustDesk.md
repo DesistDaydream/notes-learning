@@ -1,5 +1,8 @@
 ---
 title: RustDesk
+categories: []
+subjects:
+  - "[[docs/Utils/远程管理/RustDesk|RustDesk]]"
 ---
 
 # 概述

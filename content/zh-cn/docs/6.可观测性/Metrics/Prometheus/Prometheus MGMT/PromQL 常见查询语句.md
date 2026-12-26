@@ -1,6 +1,10 @@
 ---
 title: PromQL 常见查询语句
 weight: 2
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Metrics/Prometheus/PromQL/PromQL|PromQL]]"
 ---
 
 # 概述

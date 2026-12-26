@@ -1,6 +1,9 @@
 ---
 title: Terminal(终端)
 weight: 1
+categories: []
+subjects:
+  - "[[docs/Utils/Terminal(终端)/Terminal(终端)|Terminal(终端)]]"
 ---
 
 # 概述

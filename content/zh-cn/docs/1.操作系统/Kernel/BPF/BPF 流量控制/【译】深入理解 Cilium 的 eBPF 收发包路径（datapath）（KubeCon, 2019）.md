@@ -7,6 +7,10 @@ created: 2025-12-25
 description:
 tags:
   - "clippings"
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 网络/CNI/Cilium/Cilium|Cilium]]"
 ---
 ### 译者序
 

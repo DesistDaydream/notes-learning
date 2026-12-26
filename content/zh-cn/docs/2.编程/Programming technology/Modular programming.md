@@ -1,6 +1,10 @@
 ---
 title: Modular programming
 weight: 22
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/Programming technology/Modular programming|Modular programming]]"
 ---
 
 # 概述

@@ -1,6 +1,10 @@
 ---
 title: Prompt
 weight: 1
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/Prompt/Prompt|Prompt]]"
 ---
 
 # 概述

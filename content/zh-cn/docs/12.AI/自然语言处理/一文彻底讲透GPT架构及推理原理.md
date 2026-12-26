@@ -8,6 +8,10 @@ created: 2025-02-19
 description: "从开发人员的视角，围绕着大模型的正向推理过程，对大模型的原理的系统性总结，希望对初学者有所帮助。"
 tags:
   - "clippings"
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/自然语言处理/自然语言处理|自然语言处理]]"
 ---
 
 *2025年01月19日 22:30*

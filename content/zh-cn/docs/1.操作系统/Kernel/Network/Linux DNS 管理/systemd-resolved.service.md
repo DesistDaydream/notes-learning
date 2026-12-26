@@ -1,6 +1,10 @@
 ---
 title: systemd-resolved.service
 weight: 100
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Systemd/Systemd|Systemd]]"
 ---
 
 # 概述

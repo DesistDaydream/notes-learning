@@ -1,6 +1,10 @@
 ---
 title: Utility
 weight: 1
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Utility/Utility|Utility]]"
 ---
 
 # 概述

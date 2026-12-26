@@ -1,6 +1,10 @@
 ---
 title: Clonezilla
 weight: 53
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Operating system/Clonezilla|Clonezilla]]"
 ---
 
 ## 概述

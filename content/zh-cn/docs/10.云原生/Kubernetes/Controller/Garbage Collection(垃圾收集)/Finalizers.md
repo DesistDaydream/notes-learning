@@ -1,6 +1,10 @@
 ---
 title: Finalizers
 weight: 20
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Controller/Garbage Collection(垃圾收集)/Garbage Collection(垃圾收集)|Garbage Collection(垃圾收集)]]"
 ---
 
 # 概述

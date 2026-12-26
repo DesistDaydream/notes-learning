@@ -1,5 +1,9 @@
 ---
 title: RBAC 相关 Manifests 详解
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/API 访问控制/Authorization(授权)/RBAC 授权|RBAC 授权]]"
 ---
 
 # 概述

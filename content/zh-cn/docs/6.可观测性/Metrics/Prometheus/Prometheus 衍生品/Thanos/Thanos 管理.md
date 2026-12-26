@@ -1,5 +1,9 @@
 ---
 title: Thanos 管理
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Metrics/Prometheus/Prometheus 衍生品/Thanos/Thanos|Thanos]]"
 ---
 
 # Thanos Store 可能产生的问题

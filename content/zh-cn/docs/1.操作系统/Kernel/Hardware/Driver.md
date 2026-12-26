@@ -3,6 +3,10 @@ title: Driver
 weight: 20
 tags:
   - PCI
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Kernel/Linux Kernel/Linux Kernel|Linux Kernel]]"
 ---
 
 # 概述

@@ -2,6 +2,10 @@
 title: "VictoriaLogs"
 created: "2026-12-25T13:24"
 weight: 100
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Logs/VictoriaLogs|VictoriaLogs]]"
 ---
 
 # 概述

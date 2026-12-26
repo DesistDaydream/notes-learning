@@ -2,6 +2,10 @@
 title: "Node.js"
 created: "2026-09-26T11:49"
 weight: 100
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/ECMAScript/ECMAScript 环境安装与使用/Node.js|Node.js]]"
 ---
 
 # 概述

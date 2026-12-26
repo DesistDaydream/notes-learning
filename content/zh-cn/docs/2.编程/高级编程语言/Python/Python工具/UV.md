@@ -2,6 +2,10 @@
 title: UV
 created: 2026-03-17T08:21
 weight: 100
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/Python/Python工具/UV|UV]]"
 ---
 
 # 概述

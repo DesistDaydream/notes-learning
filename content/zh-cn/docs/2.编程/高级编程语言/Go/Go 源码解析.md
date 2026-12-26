@@ -1,6 +1,10 @@
 ---
 title: Go 源码解析
 weight: 10
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/Go/Go|Go]]"
 ---
 
 原文链接：<https://mp.weixin.qq.com/s/5GabUkkgIyz7nJ33OjfBkw>

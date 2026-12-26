@@ -1,6 +1,10 @@
 ---
 title: I_O
 weight: 20
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/0.计算机/I_O|I_O]]"
 ---
 
 # 概述

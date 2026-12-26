@@ -1,6 +1,10 @@
 ---
 title: Netlink
 weight: 20
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/1.操作系统/Kernel/Network/Linux 网络栈管理/Netlink/Netlink|Netlink]]"
 ---
 
 # 概述

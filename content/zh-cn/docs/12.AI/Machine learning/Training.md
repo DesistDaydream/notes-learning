@@ -2,6 +2,10 @@
 title: Training
 created: 2026-04-08T14:41
 weight: 23
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/Machine learning/Machine learning|Machine learning]]"
 ---
 
 # 概述

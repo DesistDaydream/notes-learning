@@ -2,6 +2,10 @@
 title: Power supply unit
 created: 2026-08-19T21:57
 weight: 100
+categories:
+  - "[[Categories/计算机|计算机]]"
+subjects:
+  - "[[docs/0.计算机/Power supply unit|Power supply unit]]"
 ---
 
 # 概述

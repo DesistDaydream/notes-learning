@@ -1,6 +1,10 @@
 ---
 title: SNMP 采集第三方 MIB 文件定义的设备信息
 weight: 20
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Metrics/Net-SNMP/Net-SNMP|Net-SNMP]]"
 ---
 
 # 概述

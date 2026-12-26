@@ -1,6 +1,10 @@
 ---
 title: WAL
 weight: 20
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/WAL|WAL]]"
 ---
 
 # 概述

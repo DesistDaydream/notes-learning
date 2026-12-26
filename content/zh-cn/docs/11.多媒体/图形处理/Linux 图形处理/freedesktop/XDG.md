@@ -1,6 +1,9 @@
 ---
 title: "XDG"
 weight: 20
+categories: []
+subjects:
+  - "[[docs/11.多媒体/图形处理/Linux 图形处理/freedesktop/XDG|XDG]]"
 ---
 
 # 概述

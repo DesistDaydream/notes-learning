@@ -1,6 +1,10 @@
 ---
 title: "Torch"
 weight: 20
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/科学计算/Torch|Torch]]"
 ---
 # 概述
 

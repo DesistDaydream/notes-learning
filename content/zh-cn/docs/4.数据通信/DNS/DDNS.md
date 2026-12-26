@@ -1,6 +1,10 @@
 ---
 title: DDNS
 weight: 100
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/DNS/DNS|DNS]]"
 ---
 
 # 概述

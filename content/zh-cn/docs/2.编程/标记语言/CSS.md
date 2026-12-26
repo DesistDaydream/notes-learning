@@ -1,6 +1,10 @@
 ---
 title: CSS
 weight: 2
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/标记语言/CSS|CSS]]"
 ---
 
 # 概述

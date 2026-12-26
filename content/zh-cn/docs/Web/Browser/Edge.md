@@ -1,6 +1,10 @@
 ---
 title: Edge
 weight: 4
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Browser/Edge|Edge]]"
 ---
 
 # 概述

@@ -1,6 +1,10 @@
 ---
 title: Data type
 weight: 20
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/计算机科学/Data type/Data type|Data type]]"
 ---
 
 # 概述

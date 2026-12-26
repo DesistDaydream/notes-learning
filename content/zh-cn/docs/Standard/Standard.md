@@ -2,6 +2,9 @@
 title: Standard
 created: 2026-05-06T15:45
 weight: 1
+categories: []
+subjects:
+  - "[[docs/Standard/Standard|Standard]]"
 ---
 
 # 概述

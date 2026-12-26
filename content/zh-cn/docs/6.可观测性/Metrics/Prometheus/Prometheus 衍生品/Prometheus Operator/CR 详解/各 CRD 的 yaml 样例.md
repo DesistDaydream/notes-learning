@@ -1,5 +1,9 @@
 ---
 title: 各 CRD 的 yaml 样例
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Metrics/Prometheus/Prometheus 衍生品/Prometheus Operator/Prometheus Operator|Prometheus Operator]]"
 ---
 
 # 应用实例

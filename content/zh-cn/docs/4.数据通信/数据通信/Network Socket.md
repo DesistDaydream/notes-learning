@@ -4,6 +4,10 @@ weight: 20
 tags:
   - socket
   - IPC
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/1.操作系统/Kernel/Process/Inter Process Communication/Socket/Socket|Socket]]"
 ---
 
 # 概述

@@ -1,6 +1,10 @@
 ---
 title: Snort
 weight: 20
+categories:
+  - "[[Categories/信息安全|信息安全]]"
+subjects:
+  - "[[docs/7.信息安全/Security software/Snort|Snort]]"
 ---
 
 # 概述

@@ -1,5 +1,9 @@
 ---
 title: OpenAPI 格式
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/API/OpenAPI|OpenAPI]]"
 ---
 
 参考：[官方 v3.0.3 版本文档](http://spec.openapis.org/oas/v3.0.3)

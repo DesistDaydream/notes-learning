@@ -2,6 +2,10 @@
 title: boot目录被清空下物理机无法开机的一次救援
 weight: 20
 source: https://zhangguanzhang.github.io/2019/10/12/boot-grub-rescue/
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Linux 管理/Linux 管理|Linux 管理]]"
 ---
 
 # 概述

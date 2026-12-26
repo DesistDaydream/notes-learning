@@ -1,6 +1,10 @@
 ---
 title: AJAX
 weight: 2
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/ECMAScript/ECMAScript 网络编程/AJAX|AJAX]]"
 ---
 
 # 概述

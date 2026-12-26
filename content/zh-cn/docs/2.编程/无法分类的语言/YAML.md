@@ -1,6 +1,10 @@
 ---
 title: YAML
 weight: 20
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/无法分类的语言/YAML|YAML]]"
 ---
 
 # 概述

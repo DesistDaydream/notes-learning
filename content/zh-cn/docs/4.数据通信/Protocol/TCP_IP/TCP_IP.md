@@ -1,6 +1,10 @@
 ---
 title: TCP/IP
 weight: 1
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Protocol/TCP_IP/TCP_IP|TCP_IP]]"
 ---
 
 # 概述

@@ -1,6 +1,9 @@
 ---
 title: WHATWG
 weight: 20
+categories: []
+subjects:
+  - "[[docs/Standard/Internet/WHATWG|WHATWG]]"
 ---
 
 # 概述

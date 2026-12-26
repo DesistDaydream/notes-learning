@@ -2,6 +2,10 @@
 title: Headscale MGMT
 created: 2026-07-01T14:34
 weight: 101
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Utility/Tailscale/Headscale|Headscale]]"
 ---
 
 # 概述

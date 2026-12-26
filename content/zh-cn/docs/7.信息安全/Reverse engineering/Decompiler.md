@@ -2,6 +2,10 @@
 title: "Decompiler"
 created: "2026-09-28T08:59"
 weight: 100
+categories:
+  - "[[Categories/信息安全|信息安全]]"
+subjects:
+  - "[[docs/7.信息安全/Reverse engineering/Reverse engineering|Reverse engineering]]"
 ---
 
 # 概述

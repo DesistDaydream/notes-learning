@@ -1,6 +1,10 @@
 ---
 title: ARP 与 NDP
 weight: 2
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Protocol/Data Link Layer/Data Link Layer|Data Link Layer]]"
 ---
 
 # 概述

@@ -1,5 +1,9 @@
 ---
 title: mmap可以让程序员解锁哪些骚操作？
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Kernel/Memory/Memory|Memory]]"
 ---
 
 [mmap 可以让程序员解锁哪些骚操作？](https://mp.weixin.qq.com/s/bKq-b9Ga2IA2nbhi9weZtw)

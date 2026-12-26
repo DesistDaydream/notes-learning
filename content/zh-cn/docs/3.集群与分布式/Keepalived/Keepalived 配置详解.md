@@ -1,6 +1,10 @@
 ---
 title: Keepalived 配置详解
 weight: 20
+categories:
+  - "[[Categories/集群与分布式|集群与分布式]]"
+subjects:
+  - "[[docs/3.集群与分布式/Keepalived/Keepalived|Keepalived]]"
 ---
 
 # 概述

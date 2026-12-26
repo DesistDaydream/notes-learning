@@ -1,6 +1,10 @@
 ---
 title: "MicroStack"
 weight: 20
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/OpenStack/OpenStack 衍生品/MicroStack|MicroStack]]"
 ---
 
 # 概述

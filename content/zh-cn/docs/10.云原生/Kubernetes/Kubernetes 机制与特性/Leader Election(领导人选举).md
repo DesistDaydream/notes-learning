@@ -1,5 +1,9 @@
 ---
 title: Leader Election(领导人选举)
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes|Kubernetes]]"
 ---
 
 # 概述

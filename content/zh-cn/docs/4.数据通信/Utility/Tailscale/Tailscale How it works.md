@@ -8,6 +8,10 @@ created: 2025-05-23
 description: "Understand the entire Tailscale system, how it works, how we built it, and its benefits compared to legacy VPNs. Use this article as a guide to quickly build your own Tailscale replacement."
 tags:
   - "clippings"
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Utility/Tailscale/Tailscale|Tailscale]]"
 ---
 [Blog 博客](https://tailscale.com/blog) | 三月 20, 2020
 

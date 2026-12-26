@@ -1,5 +1,9 @@
 ---
 title: 当master丢失一个节点后，如何恢复
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes|Kubernetes]]"
 ---
 
 # 故障现象

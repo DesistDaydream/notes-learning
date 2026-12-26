@@ -1,6 +1,10 @@
 ---
 title: Redhat 包管理
 weight: 20
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Operating system/Unix-like OS/RedHat 与 CentOS|RedHat 与 CentOS]]"
 ---
 # 概述
 

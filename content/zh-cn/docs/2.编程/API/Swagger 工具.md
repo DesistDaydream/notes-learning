@@ -1,5 +1,9 @@
 ---
 title: Swagger 工具
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/API/Swagger|Swagger]]"
 ---
 
 参考：[官方工具列表](https://swagger.io/tools/open-source/open-source-integrations/)

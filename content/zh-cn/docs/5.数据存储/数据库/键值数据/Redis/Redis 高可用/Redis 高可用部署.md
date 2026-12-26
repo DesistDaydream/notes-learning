@@ -1,5 +1,9 @@
 ---
 title: Redis 高可用部署
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/数据库/键值数据/Redis/Redis|Redis]]"
 ---
 
 # Docker 部署 Redis 高可用

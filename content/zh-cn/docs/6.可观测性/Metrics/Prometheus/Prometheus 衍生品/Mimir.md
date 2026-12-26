@@ -1,5 +1,9 @@
 ---
 title: Mimir
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Metrics/Prometheus/Prometheus 衍生品/Mimir|Mimir]]"
 ---
 
 # 概述

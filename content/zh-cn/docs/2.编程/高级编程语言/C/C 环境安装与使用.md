@@ -1,6 +1,10 @@
 ---
 title: C 环境安装与使用
 weight: 2
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/C/C|C]]"
 ---
 
 # 概述

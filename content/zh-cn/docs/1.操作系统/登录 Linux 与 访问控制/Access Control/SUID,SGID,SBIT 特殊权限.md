@@ -1,6 +1,10 @@
 ---
 title: SUID,SGID,SBIT 特殊权限
 weight: 20
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/登录 Linux 与 访问控制/Access Control/Access Control|Access Control]]"
 ---
 
 

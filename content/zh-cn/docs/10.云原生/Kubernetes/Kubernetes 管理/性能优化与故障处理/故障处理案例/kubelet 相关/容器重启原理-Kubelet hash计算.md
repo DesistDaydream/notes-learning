@@ -1,5 +1,9 @@
 ---
 title: 容器重启原理-Kubelet hash计算
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes|Kubernetes]]"
 ---
 
 原文链接：<https://mp.weixin.qq.com/s/8Txf6naaWaetTr2-sGyptg>

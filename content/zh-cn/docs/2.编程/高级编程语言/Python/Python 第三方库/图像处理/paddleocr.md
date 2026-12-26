@@ -1,6 +1,10 @@
 ---
 title: "OCR"
 weight: 20
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/Python/Python 第三方库/图像处理/paddleocr|paddleocr]]"
 ---
 
 # 概述

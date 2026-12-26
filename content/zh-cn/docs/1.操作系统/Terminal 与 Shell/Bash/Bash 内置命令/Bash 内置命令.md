@@ -1,6 +1,10 @@
 ---
 title: "Bash 内置命令"
 weight: 20
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Terminal 与 Shell/Bash/Bash|Bash]]"
 ---
 
 # 概述

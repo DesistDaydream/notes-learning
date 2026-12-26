@@ -1,6 +1,10 @@
 ---
 title: Microsoft OS
 weight: 1
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Operating system/Operating system|Operating system]]"
 ---
 
 # 概述

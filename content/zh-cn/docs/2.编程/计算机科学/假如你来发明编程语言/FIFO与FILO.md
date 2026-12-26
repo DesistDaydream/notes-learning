@@ -1,5 +1,9 @@
 ---
 title: FIFO与FILO
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/计算机科学/假如你来发明编程语言/FIFO与FILO|FIFO与FILO]]"
 ---
 
 # 概述

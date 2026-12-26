@@ -1,6 +1,10 @@
 ---
 title: Variable
 weight: 4
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/计算机科学/Variable|Variable]]"
 ---
 
 # 概述

@@ -1,5 +1,9 @@
 ---
 title: JSON
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/无法分类的语言/JSON|JSON]]"
 ---
 
 # 概述

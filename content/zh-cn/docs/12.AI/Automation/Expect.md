@@ -1,6 +1,10 @@
 ---
 title: Expect
 weight: 20
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/Automation/Expect|Expect]]"
 ---
 
 # 概述

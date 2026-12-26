@@ -2,6 +2,10 @@
 title: 从PTTYPE="dos"到TYPE="LVM2_member"的救援
 weight: 20
 source: https://zhangguanzhang.github.io/2019/12/03/dos-to-gpt/
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Linux 管理/Linux 管理|Linux 管理]]"
 ---
 
 # 概述

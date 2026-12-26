@@ -2,6 +2,10 @@
 title: MindSpore
 created: 2026-05-11T16:49
 weight: 70
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/科学计算/MindSpore|MindSpore]]"
 ---
 
 # 概述

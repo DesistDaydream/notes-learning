@@ -1,6 +1,10 @@
 ---
 title: YOLO
 weight: 20
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/AI Projects/Yolo|Yolo]]"
 ---
 
 # 概述

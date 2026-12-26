@@ -1,5 +1,9 @@
 ---
 title: CGroup FS
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Containerization/2.CGroup/2.CGroup|2.CGroup]]"
 ---
 
 # 概述

@@ -4,6 +4,10 @@ created: 2026-10-18T23:19
 weight: 100
 tags:
   - iommu
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/DMA|DMA]]"
 ---
 
 # 概述

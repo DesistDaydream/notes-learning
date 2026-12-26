@@ -3,6 +3,10 @@ title: SSL 与 TLS
 weight: 1
 tags:
   - Information_security
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Protocol/SSL_TLS/SSL 与 TLS|SSL 与 TLS]]"
 ---
 
 # 概述

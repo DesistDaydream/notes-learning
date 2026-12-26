@@ -1,5 +1,9 @@
 ---
 title: Samba
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/存储/存储的基础设施架构/网络附加存储/Server Message Block/Samba|Samba]]"
 ---
 
 # 概述

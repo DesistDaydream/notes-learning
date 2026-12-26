@@ -1,6 +1,10 @@
 ---
 title: "部署 KVM/QEMU 虚拟化环境"
 weight: 20
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Virtualization implementation/KVM_QEMU/KVM_QEMU|KVM_QEMU]]"
 ---
 
 # 概述

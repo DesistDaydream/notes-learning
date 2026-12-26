@@ -1,6 +1,10 @@
 ---
 title: Debugger
 weight: 40
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/Programming tools/Debugger|Debugger]]"
 ---
 
 # 概述

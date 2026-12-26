@@ -1,6 +1,10 @@
 ---
 title: log 相关模块
 weight: 20
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Nginx/Nginx|Nginx]]"
 ---
 
 # 概述

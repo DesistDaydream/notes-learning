@@ -1,5 +1,9 @@
 ---
 title: CoreDNS 应用实例
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 网络/Kubernetes DNS/CoreDNS/CoreDNS|CoreDNS]]"
 ---
 
 原文链接：<https://mp.weixin.qq.com/s/uzGhAHVqjmgH8QA8eIsS4w>

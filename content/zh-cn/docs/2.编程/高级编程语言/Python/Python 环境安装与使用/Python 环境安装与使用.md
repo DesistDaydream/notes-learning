@@ -1,6 +1,10 @@
 ---
 title: Python 环境安装与使用
 weight: 1
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/Python/Python|Python]]"
 ---
 
 # 概述

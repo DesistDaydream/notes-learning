@@ -1,6 +1,10 @@
 ---
 title: Extensions
 weight: 1
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Browser/Extensions/Extensions|Extensions]]"
 ---
 
 # 概述

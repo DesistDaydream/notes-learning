@@ -1,5 +1,9 @@
 ---
 title: CORS跨域(一)：深入理解跨域请求概念及其根因
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Protocol/HTTP/HTTP|HTTP]]"
 ---
 
 **原文链接：**<https://mp.weixin.qq.com/s/dynx7wrSINYFKZgGPcD3zQ>

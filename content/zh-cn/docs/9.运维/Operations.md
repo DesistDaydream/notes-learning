@@ -1,6 +1,10 @@
 ---
 title: Operations
 weight: 1
+categories:
+  - "[[Categories/运维|运维]]"
+subjects:
+  - "[[docs/9.运维/Operations|Operations]]"
 ---
 
 ```bash

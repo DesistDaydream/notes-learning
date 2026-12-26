@@ -2,6 +2,10 @@
 title: "llama.cpp"
 created: "2026-04-30T13:15"
 weight: 100
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/AI MGMT/llama.cpp|llama.cpp]]"
 ---
 
 # 概述

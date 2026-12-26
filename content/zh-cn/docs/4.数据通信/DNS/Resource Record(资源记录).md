@@ -1,6 +1,10 @@
 ---
 title: Resource Record(资源记录)
 weight: 2
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/DNS/DNS|DNS]]"
 ---
 
 # 概述

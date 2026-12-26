@@ -1,5 +1,9 @@
 ---
 title: Dockerfile 样例
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Containerization implementation/Docker/Docker|Docker]]"
 ---
 
 生成一个具有基本网络工具的容器，可以用来测试

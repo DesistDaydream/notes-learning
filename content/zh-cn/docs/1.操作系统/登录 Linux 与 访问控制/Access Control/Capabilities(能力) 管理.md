@@ -1,6 +1,10 @@
 ---
 title: Capabilities(能力) 管理
 weight: 3
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/登录 Linux 与 访问控制/Access Control/Access Control|Access Control]]"
 ---
 
 # 概述

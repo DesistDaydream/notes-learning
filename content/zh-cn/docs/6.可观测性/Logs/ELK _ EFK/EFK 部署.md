@@ -1,5 +1,8 @@
 ---
 title: EFK 部署
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects: []
 ---
 
 # 在 Kubernetes 中部署 EFK 套件

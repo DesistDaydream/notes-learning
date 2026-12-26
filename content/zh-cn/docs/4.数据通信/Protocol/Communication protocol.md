@@ -1,6 +1,10 @@
 ---
 title: 通信协议
 weight: 1
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/Protocol/Communication protocol|Communication protocol]]"
 ---
 
 # 概述

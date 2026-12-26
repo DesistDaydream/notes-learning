@@ -2,6 +2,10 @@
 title: Data processing
 created: 2026-04-13T14:50
 weight: 22
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/Machine learning/Machine learning|Machine learning]]"
 ---
 
 # 概述

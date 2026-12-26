@@ -1,6 +1,10 @@
 ---
 title: Clash
 weight: 10
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Proxy/Clash|Clash]]"
 ---
 
 # 概述

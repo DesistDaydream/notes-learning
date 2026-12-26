@@ -2,6 +2,10 @@
 title: Library
 weight: 101
 date: 2025-04-18T18:24:00
+categories:
+  - "[[Categories/数据通信|数据通信]]"
+subjects:
+  - "[[docs/4.数据通信/DPDK/DPDK|DPDK]]"
 ---
 
 # 概述

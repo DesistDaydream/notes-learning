@@ -2,6 +2,10 @@
 title: "Sandbox"
 created: "2026-09-24T13:09"
 weight: 100
+categories:
+  - "[[Categories/信息安全|信息安全]]"
+subjects:
+  - "[[docs/7.信息安全/Sandbox|Sandbox]]"
 ---
 
 # 概述

@@ -1,5 +1,9 @@
 ---
 title: Redis Operator
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/数据库/键值数据/Redis/Redis|Redis]]"
 ---
 
 # 通过 Operator 部署一套生产可用的 Redis 集群

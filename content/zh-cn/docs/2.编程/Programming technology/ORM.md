@@ -1,6 +1,10 @@
 ---
 title: ORM
 weight: 100
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/Programming technology/ORM|ORM]]"
 ---
 
 # 概述

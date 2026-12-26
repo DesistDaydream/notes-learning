@@ -1,6 +1,10 @@
 ---
 title: "virt-install"
 weight: 20
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Virtualization implementation/虚拟化管理/Libvirt/Libvirt API/virt-manager|virt-manager]]"
 ---
 
 # 概述

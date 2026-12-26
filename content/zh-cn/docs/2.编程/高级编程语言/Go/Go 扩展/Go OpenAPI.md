@@ -1,5 +1,9 @@
 ---
 title: Go OpenAPI
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/Go/Go|Go]]"
 ---
 
 # 自动为 Go 代码生成 [OpenAPI](/docs/2.编程/API/OpenAPI.md) 格式文档

@@ -1,5 +1,8 @@
 ---
 title: Xmanager power suit7
+categories: []
+subjects:
+  - "[[docs/Utils/Terminal(终端)/X Manager/Xmanager power suit7|Xmanager power suit7]]"
 ---
 
 097b37d09ade8de763f9473b0cc065299e88e6f23e7f67cf8b3761ec62f5a250ba79acbf59f85115c4a5ca7e5a4e47dee59fbd7581f50a1b6dd61ec988ceaa1a

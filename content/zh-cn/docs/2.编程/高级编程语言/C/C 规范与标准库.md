@@ -1,6 +1,10 @@
 ---
 title: C 规范与标准库
 weight: 3
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/C/C|C]]"
 ---
 
 # 概述

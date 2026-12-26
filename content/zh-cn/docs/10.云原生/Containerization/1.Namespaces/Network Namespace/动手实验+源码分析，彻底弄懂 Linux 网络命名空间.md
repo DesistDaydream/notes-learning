@@ -1,5 +1,9 @@
 ---
 title: 动手实验+源码分析，彻底弄懂 Linux 网络命名空间
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Containerization/1.Namespaces/Network Namespace/Network Namespace|Network Namespace]]"
 ---
 
 [动手实验 + 源码分析，彻底弄懂 Linux 网络命名空间](https://mp.weixin.qq.com/s/lscMpc5BWAEzjgYw6H0wBw)

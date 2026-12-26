@@ -1,6 +1,10 @@
 ---
 title: OOP
 weight: 2
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/Programming paradigm/Programming paradigm|Programming paradigm]]"
 ---
 
 # 概述

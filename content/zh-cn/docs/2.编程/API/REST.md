@@ -1,6 +1,10 @@
 ---
 title: REST
 weight: 20
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/API/REST|REST]]"
 ---
 
 # 概述

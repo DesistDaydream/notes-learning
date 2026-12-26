@@ -1,6 +1,10 @@
 ---
 title: AI Projects
 weight: 1
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/AI Projects/AI Projects|AI Projects]]"
 ---
 
 # 概述

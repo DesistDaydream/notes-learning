@@ -2,6 +2,10 @@
 title: "ChatBot"
 created: "2026-03-13T09:35"
 weight: 100
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/AI Projects/ChatBot|ChatBot]]"
 ---
 
 # 概述

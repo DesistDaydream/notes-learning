@@ -1,6 +1,10 @@
 ---
 title: FHS(文件系统层次标准)
 weight: 3
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Kernel/Filesystem/Filesystem|Filesystem]]"
 ---
 
 # 概述

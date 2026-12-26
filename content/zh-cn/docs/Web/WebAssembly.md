@@ -1,6 +1,10 @@
 ---
 title: WebAssembly
 weight: 4
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/WebAssembly|WebAssembly]]"
 ---
 
 # 概述

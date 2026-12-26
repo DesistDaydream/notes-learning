@@ -2,6 +2,10 @@
 title: vLLM
 created: 2026-05-07T17:03
 weight: 1
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/AI MGMT/vLLM/vLLM|vLLM]]"
 ---
 
 # 概述

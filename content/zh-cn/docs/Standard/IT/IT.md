@@ -1,6 +1,9 @@
 ---
 title: IT
 weight: 1
+categories: []
+subjects:
+  - "[[docs/Standard/IT/IT|IT]]"
 ---
 
 # 概述

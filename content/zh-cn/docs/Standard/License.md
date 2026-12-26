@@ -2,6 +2,9 @@
 title: License
 created: 2026-12-09T21:26
 weight: 4
+categories: []
+subjects:
+  - "[[docs/Standard/License|License]]"
 ---
 
 

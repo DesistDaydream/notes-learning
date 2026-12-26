@@ -1,5 +1,9 @@
 ---
 title: 让 Pod 运行在指定 Node 上
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Scheduling/Scheduling|Scheduling]]"
 ---
 
 # 概述

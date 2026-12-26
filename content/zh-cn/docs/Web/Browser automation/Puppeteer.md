@@ -1,6 +1,10 @@
 ---
 title: Puppeteer
 weight: 20
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Browser automation/Puppeteer|Puppeteer]]"
 ---
 
 # 概述

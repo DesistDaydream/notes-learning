@@ -1,5 +1,9 @@
 ---
 title: 使用 Go 构建 Kubernetes 应用
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 开发/Client Libraries/Go Client|Go Client]]"
 ---
 
 [使用 Go 构建 Kubernetes 应用](https://mp.weixin.qq.com/s/849NTst8GGFMiZZQQgrgUg)

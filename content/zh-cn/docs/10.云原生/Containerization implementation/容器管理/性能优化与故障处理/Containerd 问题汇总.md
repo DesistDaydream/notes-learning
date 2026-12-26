@@ -1,5 +1,9 @@
 ---
 title: Containerd 问题汇总
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Containerization implementation/Containerd/Containerd|Containerd]]"
 ---
 
 # 与老版本不兼容问题

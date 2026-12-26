@@ -1,5 +1,9 @@
 ---
 title: 编译 kubeadm 修改证书过期时间
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 开发/源码解析/Kubeadm|Kubeadm]]"
 ---
 
 Makefile 文件位置：<https://github.com/kubernetes/kubernetes/blob/master/build/root/Makefile>

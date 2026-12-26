@@ -1,6 +1,10 @@
 ---
 title: Rack
 weight: 50
+categories:
+  - "[[Categories/计算机|计算机]]"
+subjects:
+  - "[[docs/0.计算机/Rack|Rack]]"
 ---
 
 # 概述

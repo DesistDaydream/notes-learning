@@ -1,5 +1,9 @@
 ---
 title: iptables 源码解析
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Kernel/Network/Linux 网络流量控制/Netfilter/Iptables/Iptables|Iptables]]"
 ---
 
 原文链接：<https://mp.weixin.qq.com/s/O084fYzUFk7jAzJ2DDeADg>

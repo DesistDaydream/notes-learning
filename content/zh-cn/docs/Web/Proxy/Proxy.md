@@ -2,6 +2,10 @@
 title: Proxy
 weight: 1
 created: 2026-04-11T10:51
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Proxy/Proxy|Proxy]]"
 ---
 
 # 概述

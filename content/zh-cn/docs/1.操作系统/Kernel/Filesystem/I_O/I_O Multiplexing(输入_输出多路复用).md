@@ -1,5 +1,9 @@
 ---
 title: I/O Multiplexing(输入/输出多路复用)
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Kernel/Filesystem/I_O/I_O|I_O]]"
 ---
 
 # 概述

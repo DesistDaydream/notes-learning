@@ -1,6 +1,9 @@
 ---
 title: Mobile APP
 weight: 100
+categories: []
+subjects:
+  - "[[docs/Mobile device/Mobile APP|Mobile APP]]"
 ---
 
 # 概述

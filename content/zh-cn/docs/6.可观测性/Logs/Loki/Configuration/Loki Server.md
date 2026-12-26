@@ -2,6 +2,10 @@
 title: Loki Server
 weight: 1
 created: 2026-03-09T10:27
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/6.可观测性/Logs/Loki/Loki|Loki]]"
 ---
 
 # 概述

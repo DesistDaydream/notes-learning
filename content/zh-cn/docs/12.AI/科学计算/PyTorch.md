@@ -1,8 +1,12 @@
 ---
 title: PyTorch
 weight: 60
-tags:
-  - Python
+categories:
+  - "[[Categories/AI|AI]]"
+language:
+  - "[[docs/2.编程/高级编程语言/Python/Python|Python]]"
+subjects:
+  - "[[docs/12.AI/科学计算/PyTorch|PyTorch]]"
 ---
 
 # 概述

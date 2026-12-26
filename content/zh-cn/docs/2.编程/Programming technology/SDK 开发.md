@@ -1,6 +1,10 @@
 ---
 title: SDK 开发
 weight: 100
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/编程|编程]]"
 ---
 
 # 概述

@@ -2,6 +2,10 @@
 title: "Hugo MGMT"
 created: "2026-07-28T16:08"
 weight: 100
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/网站搭建/Hugo/Hugo|Hugo]]"
 ---
 
 # 概述

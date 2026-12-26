@@ -1,5 +1,9 @@
 ---
 title: CRI 对比
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubelet/Kubelet|Kubelet]]"
 ---
 
 原文：[阳明公众号](https://mp.weixin.qq.com/s/H3vUUvEiOfLkd_YEoo8sNg)

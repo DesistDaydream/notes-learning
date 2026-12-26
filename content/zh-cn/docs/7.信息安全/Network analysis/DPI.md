@@ -1,6 +1,10 @@
 ---
 title: DPI
 weight: 3
+categories:
+  - "[[Categories/信息安全|信息安全]]"
+subjects:
+  - "[[docs/7.信息安全/Network analysis/Network analysis|Network analysis]]"
 ---
 
 # 概述

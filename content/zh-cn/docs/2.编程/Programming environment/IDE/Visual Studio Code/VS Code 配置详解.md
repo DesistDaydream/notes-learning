@@ -1,5 +1,9 @@
 ---
 title: VS Code 配置详解
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/Programming environment/IDE/Visual Studio Code/Visual Studio Code|Visual Studio Code]]"
 ---
 
 # 概述

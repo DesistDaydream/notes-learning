@@ -1,6 +1,10 @@
 ---
 title: 不通过数学解释 LLMs 是如何工作的
 weight: 20
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/自然语言处理/自然语言处理|自然语言处理]]"
 ---
 
 # 概述

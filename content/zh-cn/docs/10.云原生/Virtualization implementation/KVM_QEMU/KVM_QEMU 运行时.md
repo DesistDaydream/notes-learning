@@ -1,6 +1,10 @@
 ---
 title: KVM/QEMU 运行时
 weight: 5
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Virtualization implementation/KVM_QEMU/KVM_QEMU|KVM_QEMU]]"
 ---
 
 # 概述

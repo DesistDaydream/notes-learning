@@ -1,5 +1,9 @@
 ---
 title: rule 与 route
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Linux 管理/Linux 网络管理工具/Iproute 工具包/ip/ip|ip]]"
 ---
 
 # 概述

@@ -1,6 +1,9 @@
 ---
 title: CDN
 weight: 100
+categories: []
+subjects:
+  - "[[docs/8.通用技术/CDN/CDN|CDN]]"
 ---
 
 # 概述

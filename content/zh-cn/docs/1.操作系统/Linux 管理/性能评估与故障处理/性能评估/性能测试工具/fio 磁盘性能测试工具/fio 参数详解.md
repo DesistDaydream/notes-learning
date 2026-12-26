@@ -1,5 +1,9 @@
 ---
 title: fio 参数详解
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Linux 管理/性能评估与故障处理/性能评估/性能测试工具/fio 磁盘性能测试工具/fio 磁盘性能测试工具|fio 磁盘性能测试工具]]"
 ---
 
 # fio Job file 参数详解

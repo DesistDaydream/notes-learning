@@ -1,6 +1,10 @@
 ---
 title: "Hugo 配置"
 weight: 20
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/网站搭建/Hugo/Hugo|Hugo]]"
 ---
 
 # 概述

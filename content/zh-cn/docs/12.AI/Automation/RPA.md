@@ -1,6 +1,10 @@
 ---
 title: RPA
 weight: 20
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/Automation/Automation|Automation]]"
 ---
 
 # 概述

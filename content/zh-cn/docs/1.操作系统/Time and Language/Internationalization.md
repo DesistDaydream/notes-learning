@@ -1,6 +1,10 @@
 ---
 title: Internationalization
 weight: 20
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Time and Language/Internationalization|Internationalization]]"
 ---
 
 # 概述

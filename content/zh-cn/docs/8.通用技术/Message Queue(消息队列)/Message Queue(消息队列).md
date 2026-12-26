@@ -1,6 +1,9 @@
 ---
 title: Message Queue(消息队列)
 weight: 1
+categories: []
+subjects:
+  - "[[docs/8.通用技术/Message Queue(消息队列)/Message Queue(消息队列)|Message Queue(消息队列)]]"
 ---
 
 

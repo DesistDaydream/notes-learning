@@ -1,5 +1,9 @@
 ---
 title: Argo CD
+categories:
+  - "[[Categories/运维|运维]]"
+subjects:
+  - "[[docs/9.运维/DevOps/ArgoCD/Argo CD|Argo CD]]"
 ---
 
 # 概述

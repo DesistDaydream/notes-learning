@@ -1,5 +1,9 @@
 ---
 title: Node 资源预留与 Pod 驱逐
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubelet/Kubelet|Kubelet]]"
 ---
 
 # 概述

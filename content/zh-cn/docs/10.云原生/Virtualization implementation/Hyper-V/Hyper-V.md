@@ -1,6 +1,10 @@
 ---
 title: "Hyper-V"
 weight: 20
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Virtualization implementation/Hyper-V/Hyper-V|Hyper-V]]"
 ---
 
 # 概述

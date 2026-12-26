@@ -2,6 +2,10 @@
 title: KVM/QEMU 镜像
 created: 2026-04-12T14:28
 weight: 4
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Virtualization implementation/KVM_QEMU/KVM_QEMU|KVM_QEMU]]"
 ---
 
 # 概述

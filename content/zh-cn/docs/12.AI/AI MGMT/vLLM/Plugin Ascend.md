@@ -2,6 +2,10 @@
 title: "Ascend Plugin"
 created: "2026-05-08T20:08"
 weight: 100
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/AI MGMT/vLLM/vLLM|vLLM]]"
 ---
 
 # 概述

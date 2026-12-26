@@ -1,5 +1,9 @@
 ---
 title: gRPC
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Kernel/Process/Inter Process Communication/RPC/RPC|RPC]]"
 ---
 
 # 概述

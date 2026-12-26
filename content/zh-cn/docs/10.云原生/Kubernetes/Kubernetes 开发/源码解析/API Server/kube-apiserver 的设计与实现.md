@@ -1,6 +1,10 @@
 ---
 title: kube-apiserver 的设计与实现
 weight: 20
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/API Resource 与 Object/API Server/API Server|API Server]]"
 ---
 
 # 概述

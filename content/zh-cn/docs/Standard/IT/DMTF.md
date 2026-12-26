@@ -1,6 +1,9 @@
 ---
 title: DMTF
 weight: 20
+categories: []
+subjects:
+  - "[[docs/Standard/IT/DMTF|DMTF]]"
 ---
 
 # 概述

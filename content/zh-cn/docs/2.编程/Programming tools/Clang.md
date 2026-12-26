@@ -1,6 +1,10 @@
 ---
 title: Clang
 weight: 13
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/Programming tools/LLVM|LLVM]]"
 ---
 
 # 概述

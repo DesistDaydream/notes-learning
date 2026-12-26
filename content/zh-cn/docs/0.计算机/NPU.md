@@ -2,6 +2,10 @@
 title: NPU
 created: 2026-04-27T11:31
 weight: 8
+categories:
+  - "[[Categories/计算机|计算机]]"
+subjects:
+  - "[[docs/0.计算机/NPU|NPU]]"
 ---
 
 # 概述

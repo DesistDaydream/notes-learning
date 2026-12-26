@@ -1,6 +1,9 @@
 ---
 title: Internet
 weight: 1
+categories: []
+subjects:
+  - "[[docs/Standard/Internet/Internet|Internet]]"
 ---
 
 # 概述

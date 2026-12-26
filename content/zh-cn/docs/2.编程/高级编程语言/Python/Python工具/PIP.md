@@ -1,6 +1,10 @@
 ---
 title: "PIP"
 weight: 20
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/Python/Python工具/PIP|PIP]]"
 ---
 
 # 概述

@@ -1,6 +1,10 @@
 ---
 title: Audit
 weight: 2
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/系统审计/系统审计|系统审计]]"
 ---
 
 # 概述

@@ -1,6 +1,10 @@
 ---
 title: Journal
 weight: 4
+categories:
+  - "[[Categories/可观测性|可观测性]]"
+subjects:
+  - "[[docs/1.操作系统/Systemd/Systemd|Systemd]]"
 ---
 
 # 概述

@@ -1,6 +1,10 @@
 ---
 title: "Web"
 weight: 1
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Web|Web]]"
 ---
 
 # 概述

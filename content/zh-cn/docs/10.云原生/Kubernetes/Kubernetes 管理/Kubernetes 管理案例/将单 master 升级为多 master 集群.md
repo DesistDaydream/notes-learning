@@ -1,5 +1,9 @@
 ---
 title: 将单 master 升级为多 master 集群
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes|Kubernetes]]"
 ---
 
 # 如何将单 master 升级为多 master 集群

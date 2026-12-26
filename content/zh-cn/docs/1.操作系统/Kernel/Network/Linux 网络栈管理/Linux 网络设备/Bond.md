@@ -3,6 +3,10 @@ title: Bond 与 Team
 weight: 20
 tags:
   - team
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Kernel/Network/Linux 网络栈管理/Linux 网络设备/Linux 网络设备|Linux 网络设备]]"
 ---
 
 # 概述

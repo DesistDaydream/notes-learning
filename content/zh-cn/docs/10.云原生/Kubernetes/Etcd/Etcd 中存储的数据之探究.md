@@ -1,5 +1,10 @@
 ---
 title: Etcd 中存储的数据之探究
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Etcd/Etcd|Etcd]]"
+  - "[[docs/10.云原生/Kubernetes/Kubernetes|Kubernetes]]"
 ---
 
 # 概述

@@ -1,6 +1,10 @@
 ---
 title: ClickHouse SQL
 weight: 20
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/数据库/关系数据/ClickHouse/ClickHouse|ClickHouse]]"
 ---
 
 # 概述

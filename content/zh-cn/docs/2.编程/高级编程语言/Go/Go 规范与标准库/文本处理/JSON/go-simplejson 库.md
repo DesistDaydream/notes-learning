@@ -1,6 +1,10 @@
 ---
 title: "go-simplejson 库"
 weight: 20
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/高级编程语言/Go/Go 规范与标准库/文本处理/JSON/go-simplejson 库|go-simplejson 库]]"
 ---
 
 # 概述

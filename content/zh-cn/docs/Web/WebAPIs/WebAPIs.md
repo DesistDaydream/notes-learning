@@ -1,6 +1,10 @@
 ---
 title: WebAPIs
 weight: 1
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/WebAPIs/WebAPIs|WebAPIs]]"
 ---
 
 # 概述

@@ -1,5 +1,9 @@
 ---
 title: NetworkPolicy 网络策略
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes|Kubernetes]]"
 ---
 
 如果想要正常使用 NetworkPolicy 对象，则集群的网路插件必须要支持该功能

@@ -5,6 +5,10 @@ tags:
   - Proxy
   - Network
   - Web
+categories:
+  - "[[Categories/Web|Web]]"
+subjects:
+  - "[[docs/Web/Nginx/Nginx|Nginx]]"
 ---
 
 # 概述

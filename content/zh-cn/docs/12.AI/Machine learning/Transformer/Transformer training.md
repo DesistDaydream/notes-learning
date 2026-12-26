@@ -2,6 +2,10 @@
 title: Transformer training
 created: 2026-04-13T15:17
 weight: 11
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/Machine learning/Transformer/Transformer|Transformer]]"
 ---
 
 # 概述

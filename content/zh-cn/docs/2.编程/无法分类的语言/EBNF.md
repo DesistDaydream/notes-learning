@@ -1,5 +1,9 @@
 ---
 title: EBNF
+categories:
+  - "[[Categories/编程|编程]]"
+subjects:
+  - "[[docs/2.编程/无法分类的语言/EBNF|EBNF]]"
 ---
 
 # 概述

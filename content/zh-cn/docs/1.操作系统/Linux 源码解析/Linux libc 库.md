@@ -1,6 +1,10 @@
 ---
 title: Linux libc 库
 weight: 2
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Linux 源码解析/Linux libc 库|Linux libc 库]]"
 ---
 
 # 概述

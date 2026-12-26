@@ -2,6 +2,10 @@
 title: Computing platform
 created: 2026-04-29T12:58
 weight: 1
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/Computing platform/Computing platform|Computing platform]]"
 ---
 
 # 概述

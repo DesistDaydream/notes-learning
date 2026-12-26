@@ -1,6 +1,10 @@
 ---
 title: ConfigMap 配置详解
 weight: 20
+categories:
+  - "[[Categories/云原生|云原生]]"
+subjects:
+  - "[[docs/10.云原生/Kubernetes/Kubernetes 网络/Ingress/Ingress Controller/Nginx/Nginx|Nginx]]"
 ---
 
 # 概述

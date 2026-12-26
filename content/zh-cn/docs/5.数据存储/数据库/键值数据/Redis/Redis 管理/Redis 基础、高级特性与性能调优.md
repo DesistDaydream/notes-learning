@@ -1,5 +1,9 @@
 ---
 title: Redis 基础、高级特性与性能调优
+categories:
+  - "[[Categories/数据存储|数据存储]]"
+subjects:
+  - "[[docs/5.数据存储/数据库/键值数据/Redis/Redis|Redis]]"
 ---
 
 # 概述

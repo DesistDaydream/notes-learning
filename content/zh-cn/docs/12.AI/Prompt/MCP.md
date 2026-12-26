@@ -1,6 +1,10 @@
 ---
 title: MCP
 weight: 11
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/Prompt/MCP|MCP]]"
 ---
 
 # 概述

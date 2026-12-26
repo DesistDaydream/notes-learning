@@ -1,6 +1,10 @@
 ---
 title: Syscalls 列表
 weight: 20
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Kernel/System Call/System Call|System Call]]"
 ---
 
 # 概述

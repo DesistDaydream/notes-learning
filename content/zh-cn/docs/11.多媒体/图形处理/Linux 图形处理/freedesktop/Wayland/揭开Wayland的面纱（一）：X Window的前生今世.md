@@ -1,5 +1,8 @@
 ---
 title: 揭开Wayland的面纱（一）：X Window的前生今世
+categories: []
+subjects:
+  - "[[docs/11.多媒体/图形处理/Linux 图形处理/X Window|X Window]]"
 ---
 原文： https://imtx.me/blog/introduce-wayland-2/
 

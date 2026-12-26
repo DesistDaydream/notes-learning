@@ -1,6 +1,10 @@
 ---
 title: "Windows包管理"
 weight: 20
+categories:
+  - "[[Categories/操作系统|操作系统]]"
+subjects:
+  - "[[docs/1.操作系统/Operating system/Microsoft OS/Microsoft OS|Microsoft OS]]"
 ---
 
 # 概述

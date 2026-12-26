@@ -2,6 +2,10 @@
 title: Transformer inference
 created: 2026-04-08T14:50
 weight: 12
+categories:
+  - "[[Categories/AI|AI]]"
+subjects:
+  - "[[docs/12.AI/Machine learning/Transformer/Transformer|Transformer]]"
 ---
 
 # 概述

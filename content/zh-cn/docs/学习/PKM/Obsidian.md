@@ -1,6 +1,12 @@
 ---
 title: Obsidian
 weight: 20
+categories:
+  - "[[Categories/学习|学习]]"
+  - "[[docs/学习/PKM/PKM|PKM]]"
+  - "[[Categories/公司|公司]]"
+subjects:
+  - "[[docs/学习/PKM/Obsidian|Obsidian]]"
 ---
 
 # 概述
